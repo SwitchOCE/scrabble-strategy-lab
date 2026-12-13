@@ -1,0 +1,278 @@
+{
+ "Sonnet plain": [
+  [
+   "A",
+   "FARINAS dumps 6 tiles and the lead is 52."
+  ],
+  [
+   "B",
+   "KENTIA scores 4 more and leaves 2 tiles to go out quickly."
+  ],
+  [
+   "A",
+   "K1 puts I on row 1, which opens a lane through both TWS squares, H1 and O1."
+  ],
+  [
+   "B",
+   "MOI scores 5 more and plays 3 tiles to OM's 2."
+  ],
+  [
+   "A",
+   "It plays six tiles including Z, Y and C and keeps I."
+  ],
+  [
+   "A",
+   "Opp may hold a bingo from AEFGINRS, so fewer leftovers and more points help."
+  ],
+  [
+   "A",
+   "Different tiles on board could change this."
+  ],
+  [
+   "A",
+   "REI scores 4 more but keeps a bulkier rack."
+  ],
+  [
+   "A",
+   "VISIE scores 16 more and uses the H15-side TWS, though it spends the S."
+  ],
+  [
+   "B",
+   "The Q is probably with opp (7 in 8 chance) and has no U to go with."
+  ],
+  [
+   "B",
+   "ROTUNDA plays six tiles and leaves E, giving a 2-tile rack to go out first."
+  ],
+  [
+   "A",
+   "Trailing 114, Za's +64 now matters more than keeping the blank (about 25 points)."
+  ]
+ ],
+ "Sonnet check": [
+  [
+   "A",
+   "FARINAS leaves W plus the last tile, so I can go out next turn and double-score the opponent's rack."
+  ],
+  [
+   "B",
+   "KANT keeps EIN, and the unseen J, V, V and Y make a clumsy draw worse for a longer rack."
+  ],
+  [
+   "A",
+   "Both score 82, but K1 puts an I on row 1, so an 8-letter word through I on K1 could reach both triple-word squares for 9x."
+  ],
+  [
+   "B",
+   "With one tile in the bag, both plays empty it, so B's extra points and shorter rack come at no cost."
+  ],
+  [
+   "A",
+   "CAZ keeps IINY, a clunky rack, and leaves no real compensation."
+  ],
+  [
+   "A",
+   "The opponent's possible bingo is a risk for both options, so it shouldn't decide the choice."
+  ],
+  [
+   "A",
+   "Same 29 points, but F is easier to go out with than V, which has no two-letter word."
+  ],
+  [
+   "B",
+   "With a 59-point lead and no obvious 7-letter bingo, the opponent can't plausibly come back."
+  ],
+  [
+   "A",
+   "VISIE scores 16 more and uses the H15 triple-word square, while the lane it opens needs a VISIES hook."
+  ],
+  [
+   "B",
+   "The opponent probably holds the Q, which makes going out hard for them."
+  ],
+  [
+   "B",
+   "QAT scores 6 more but keeps DENOU, which gets stuck if the opponent plays out with something like MOTHERS."
+  ],
+  [
+   "A",
+   "The board looks closed, so keeping the blank for BLITZ may not produce a bingo."
+  ]
+ ],
+ "Opus plain": [
+  [
+   "A",
+   "FARINAS keeps only W and leaves you near going out; AJAR scores 10 more but strands F and W."
+  ],
+  [
+   "B",
+   "KENTIA scores 4 more and leaves just N, so you can go out quickly while the opponent likely holds clunky VV or J."
+  ],
+  [
+   "A",
+   "K3 keeps the I off row 1, giving fewer hooks toward the triple-word squares."
+  ],
+  [
+   "B",
+   "MOI scores 5 more than OM, and EORT is still a sound leave for the final turns."
+  ],
+  [
+   "A",
+   "CYANIZE matches CAZ's score within one point and keeps I instead of the cramped IINY."
+  ],
+  [
+   "A",
+   "HEAPER scores 6 more than HAET and keeps ET, which is easier to play out than EEP."
+  ],
+  [
+   "A",
+   "Keeping F is more flexible than V, which has few short plays, so GRAVED is better for going out."
+  ],
+  [
+   "B",
+   "REI scores 4 more, avoids keeping duplicate IIR, and leaves AIOR, which plays out more easily."
+  ],
+  [
+   "A",
+   "VIVO's EHIS leave is better but doesn't make up that gap."
+  ],
+  [
+   "B",
+   "The opponent will probably be stuck holding the Q, which favors taking points now."
+  ],
+  [
+   "A",
+   "QAT scores 6 more and keeps several tiles for the next move, but THERMOS-type bingos from DEHMORST make this uncertain."
+  ],
+  [
+   "A",
+   "Za scores 32 more than BLITZ, worth more than keeping the blank."
+  ]
+ ],
+ "Opus check": [
+  [
+   "A",
+   "AJAR keeps FINW, so an opponent bingo that goes out costs about 20 more."
+  ],
+  [
+   "B",
+   "Opponent's tiles include JVV and cannot go out quickly, so you likely go out next turn."
+  ],
+  [
+   "A",
+   "K1 puts a letter on row 1 and opens triple-word lanes there; K3 keeps them shut."
+  ],
+  [
+   "B",
+   "Lane blocking looks similar for both plays; low confidence."
+  ],
+  [
+   "A",
+   "CYANIZE scores within a point of CAZ, keeps I instead of IINY and draws six fresh tiles."
+  ],
+  [
+   "A",
+   "Either way the opponent may bingo with FEARINGS-type tiles, so that threat cancels out."
+  ],
+  [
+   "A",
+   "V has no two-letter word in CSW and may stick."
+  ],
+  [
+   "B",
+   "Your 59-point lead wins with either play."
+  ],
+  [
+   "A",
+   "VISIE scores 16 more than VIVO, which is worth spending the S at a 102-point lead."
+  ],
+  [
+   "B",
+   "The opponent holds Q with no U unseen, so they cannot go out quickly, giving you two turns to empty ASU."
+  ],
+  [
+   "B",
+   "ROTUNDA takes the lead and keeps one tile, so you can go out next turn with a two-letter play."
+  ],
+  [
+   "A",
+   "BLITZ keeps the blank but leaves you 82 behind, needing two bingos on a closed board."
+  ]
+ ],
+ "Sonnet cards": [
+  [
+   "A",
+   "A beats opp's T-out (+63) by 1; it loses on L and O in both."
+  ],
+  [
+   "B",
+   "KENTIA scores +4 and leaves N plus the draw, so exiting is easier than from EIN plus the draw."
+  ],
+  null,
+  [
+   "B",
+   "Draws D, K, N, R, S let opp go out in both, and I lose either way."
+  ],
+  null,
+  [
+   "B",
+   "A lets opp out for +74 to +101 on six of eight draws, and only G or I are safe."
+  ],
+  [
+   "A",
+   "Keeping F can exit via FA, FE or FY."
+  ],
+  [
+   "B",
+   "After A, drawing A lets opp play DIATRON +68 and I lose by 1 (75-68-8)."
+  ],
+  null,
+  [
+   "A",
+   "B lets opp go out with EPILATES +74 if I draw Q, and I lose."
+  ],
+  [
+   "A",
+   "Opp outs only on an M draw (REDSHORT +89) after A. After B they also out on D (+92) or R (+84)."
+  ],
+  null
+ ],
+ "Opus cards": [
+  [
+   "A",
+   "FARINAS loses to immediate outs only on the L or O draws (3/8); T's ESCALLOP falls 1 short."
+  ],
+  [
+   "A",
+   "KANT keeps EIN, which goes out with L, R or V (LINE, REIN, VEIN)."
+  ],
+  null,
+  [
+   "B",
+   "Both lose to the same six bingo draws."
+  ],
+  null,
+  [
+   "B",
+   "HEAPER loses to opponent outs on 6 of 8 draws (FINGERS, FARSING and others, up to 101)."
+  ],
+  [
+   "A",
+   "Same score, no outs either way. Keeping F leaves easy two-letter exits (EF, FA, IF, OF)."
+  ],
+  [
+   "B",
+   "After AERO, an A draw lets DIATRON +68 plus the doubled IIRA (8) win by 1."
+  ],
+  null,
+  [
+   "A",
+   "REEN loses outright if we draw the Q (EPILATES +74 plus 26 for doubled ASUQ)."
+  ],
+  [
+   "A",
+   "ROTUNDA allows three (D, M, R) and leads by only 2."
+  ],
+  null
+ ]
+}

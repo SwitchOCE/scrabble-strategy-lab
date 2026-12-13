@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+/bridge
+/rules
+/six
+/draws
+/*.exe
+/*.csv
+*.kwg
+*.kwl
+*.txt
+.env*
+private/
+.DS_Store
+!data/positions.txt
+!data/cards.txt
+/offline

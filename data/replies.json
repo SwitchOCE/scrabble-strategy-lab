@@ -1,0 +1,892 @@
+{
+ "K01": {
+  "4G FARINAS": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 2,
+    "count": 9,
+    "best": [
+     76,
+     "3A APOSTLE"
+    ],
+    "margin": -12
+   },
+   "O": {
+    "weight": 1,
+    "count": 3,
+    "best": [
+     74,
+     "2B PALLETS"
+    ],
+    "margin": -10
+   },
+   "P": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     63,
+     "A6 ESCALLOP"
+    ],
+    "margin": 1
+   }
+  },
+  "14B AJAR": {
+   "A": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     72,
+     "4F PLOTLESS"
+    ],
+    "margin": -10
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 2,
+    "count": 9,
+    "best": [
+     74,
+     "2B POTALES"
+    ],
+    "margin": -12
+   },
+   "O": {
+    "weight": 1,
+    "count": 4,
+    "best": [
+     74,
+     "2B PALLETS"
+    ],
+    "margin": -12
+   },
+   "P": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     63,
+     "A6 ESCALLOP"
+    ],
+    "margin": -1
+   }
+  }
+ },
+ "K02": {
+  "D1 KANT": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "J": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "V": {
+    "weight": 2,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "Y": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  },
+  "D1 KENTIA": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "J": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "V": {
+    "weight": 2,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "Y": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  }
+ },
+ "K04": {
+  "N5 OM": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "D": {
+    "weight": 1,
+    "count": 12,
+    "best": [
+     85,
+     "M2 TANKERS"
+    ],
+    "margin": -66
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "K": {
+    "weight": 1,
+    "count": 18,
+    "best": [
+     77,
+     "M1 STARNED"
+    ],
+    "margin": -64
+   },
+   "N": {
+    "weight": 1,
+    "count": 12,
+    "best": [
+     91,
+     "L4 STRAKED"
+    ],
+    "margin": -70
+   },
+   "R": {
+    "weight": 1,
+    "count": 8,
+    "best": [
+     91,
+     "L4 STANKED"
+    ],
+    "margin": -70
+   },
+   "S": {
+    "weight": 1,
+    "count": 6,
+    "best": [
+     91,
+     "L4 TRANKED"
+    ],
+    "margin": -70
+   },
+   "T": {
+    "weight": 1,
+    "count": 9,
+    "best": [
+     91,
+     "L4 SNARKED"
+    ],
+    "margin": -70
+   }
+  },
+  "N6 MOI": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "D": {
+    "weight": 1,
+    "count": 5,
+    "best": [
+     86,
+     "M2 RANKEST"
+    ],
+    "margin": -60
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "K": {
+    "weight": 1,
+    "count": 10,
+    "best": [
+     80,
+     "M2 DARNEST"
+    ],
+    "margin": -60
+   },
+   "N": {
+    "weight": 1,
+    "count": 6,
+    "best": [
+     91,
+     "L4 STRAKED"
+    ],
+    "margin": -63
+   },
+   "R": {
+    "weight": 1,
+    "count": 4,
+    "best": [
+     91,
+     "L4 STANKED"
+    ],
+    "margin": -63
+   },
+   "S": {
+    "weight": 1,
+    "count": 2,
+    "best": [
+     91,
+     "L4 TRANKED"
+    ],
+    "margin": -63
+   },
+   "T": {
+    "weight": 1,
+    "count": 4,
+    "best": [
+     91,
+     "L4 SNARKED"
+    ],
+    "margin": -63
+   }
+  }
+ },
+ "K06": {
+  "N10 HEAPER": {
+   "A": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     96,
+     "O6 FINGERS"
+    ],
+    "margin": -48
+   },
+   "E": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     101,
+     "O6 FARSING"
+    ],
+    "margin": -53
+   },
+   "F": {
+    "weight": 1,
+    "count": 9,
+    "best": [
+     96,
+     "O7 SERINGA"
+    ],
+    "margin": -54
+   },
+   "G": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "N": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     74,
+     "11H FEGARIES"
+    ],
+    "margin": -26
+   },
+   "R": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     101,
+     "O6 FEASING"
+    ],
+    "margin": -53
+   },
+   "S": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     101,
+     "O6 FEARING"
+    ],
+    "margin": -53
+   }
+  },
+  "H1 HAET": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "F": {
+    "weight": 1,
+    "count": 2,
+    "best": [
+     75,
+     "10I SERINGA"
+    ],
+    "margin": -45
+   },
+   "G": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     75,
+     "10I SERAFIN"
+    ],
+    "margin": -41
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "N": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  }
+ },
+ "K07": {
+  "2I GRAVED": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "B": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "M": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "U": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  },
+  "2I DEFRAG": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "B": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "M": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "U": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  }
+ },
+ "K08": {
+  "12L AERO": {
+   "A": {
+    "weight": 2,
+    "count": 1,
+    "best": [
+     68,
+     "B7 DIATRON"
+    ],
+    "margin": -1
+   },
+   "D": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "N": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "O": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  },
+  "3B REI": {
+   "A": {
+    "weight": 2,
+    "count": 1,
+    "best": [
+     68,
+     "B7 DIATRON"
+    ],
+    "margin": 1
+   },
+   "D": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     60,
+     "O6 NATATORIA"
+    ],
+    "margin": 7
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "N": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "O": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  }
+ },
+ "K10": {
+  "I13 AE": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "P": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "Q": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  },
+  "14A REEN": {
+   "A": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "I": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "L": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "P": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "Q": {
+    "weight": 1,
+    "count": 3,
+    "best": [
+     74,
+     "14H EPILATES"
+    ],
+    "margin": -42
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  }
+ },
+ "K11": {
+  "11C QAT": {
+   "D": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "H": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "M": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     89,
+     "15C REDSHORT"
+    ],
+    "margin": -99
+   },
+   "O": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  },
+  "15C ROTUNDA": {
+   "D": {
+    "weight": 1,
+    "count": 3,
+    "best": [
+     92,
+     "14I THERMOS"
+    ],
+    "margin": -96
+   },
+   "E": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "H": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "M": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     79,
+     "14I DEHORTS"
+    ],
+    "margin": -85
+   },
+   "O": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "R": {
+    "weight": 1,
+    "count": 1,
+    "best": [
+     84,
+     "14I METHODS"
+    ],
+    "margin": -86
+   },
+   "S": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   },
+   "T": {
+    "weight": 1,
+    "count": 0,
+    "best": null,
+    "margin": null
+   }
+  }
+ },
+ "K03": {
+  "winning_racks": 11976,
+  "physical": 16565816,
+  "total": 778789440
+ }
+}

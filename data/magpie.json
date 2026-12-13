@@ -1,0 +1,167 @@
+{
+  "p58-a-9": [
+    "cgp 15/15/15/15/10R4/9BEET2/4PA2BOFFO2/3GARUDA1A4/4GI1E2L4/4OK1c2LO3/4DI1E2EX3/7A2NO3/7S7/7E7/7S7 ACIINYZ/ 160/130 0",
+    "addmoves 8M CAZ, 14B CYANIZE",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p58-b-16": [
+    "cgp 7ALLERION/13U1/11BAT1/11ORB1/11FEE1/9J1FAGs/7LYE1ES1A/7AGUED2I/7WOX2V1K/4CHINE3OPE/12MOI/13OS/12ZE1/9NITID1/7TOUTON2 AIINRSS/ 218/412 0",
+    "addmoves 2B RAISINS, E7 NARCISSI",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p59-a-1": [
+    "cgp 15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 ?LNTWWX/ 0/0 0",
+    "addmoves ex LTWWX, ex LNTWW",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p59-a-15": [
+    "cgp 3H3NIQAB3/1URANIDE3AR2/3R7LO2/3R6FET2/2TYPIFY2REO2/10INN2/10S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/7I3T3/4GREWSOME3/PILAU2I3S3 ?CEEGOU/ 344/248 0",
+    "addmoves N2 CUE, C1 CROUTE",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p59-a-19": [
+    "cgp 2CH3NIQAB3/1URANIDE3AR2/2OR7LO2/2UR6FET2/2TYPIFY2REO2/1ZE7INN2/ME4JAB1S4/ON5LOUED3/V5VAX1tE3/I9TO3/N9ED3/G10A3/7I3T3/4GREWSOME3/PILAU2I3S3 ?EGHSTW/ 436/341 0",
+    "addmoves 15J WaSHES, N1 HEWS",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p59-b-2": [
+    "cgp 15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 DEEELOU/ 0/0 1",
+    "addmoves H8 EELED, H8 LOUED",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p59-b-8": [
+    "cgp 15/15/15/15/13G1/13R1/8V4E1/7LA4W1/7OX4S1/7U5O1/3FRISETtE2M1/BALEEN1DEODATES/15/15/15 AIIINRT/ 124/211 0",
+    "addmoves 13L AIRT, 8M IWI",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-a-5": [
+    "cgp 15/15/15/15/15/15/15/STOWAGES7/7W7/3VOLTED6/6OR7/6IF7/6T8/6O8/6I8 EHIIOSV/ 128/26 0",
+    "addmoves 15D VISIE, 15D HIOIS",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-a-7": [
+    "cgp 15/15/15/3M11/3I11/3A11/3O11/STOWAGES7/7W7/3VOLTED6/6OR7/6IF7/6T8/6O8/3VISIE7 EHIJNOQ/ 164/46 0",
+    "addmoves E3 QIN, C3 JOHN",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-a-13": [
+    "cgp J5S8/E5U8/E3Q1B8/DE1MI1s8/1N1IN1P8/1A1A2A8/1C1OM1C8/STOWAGES7/1I2G2W7/1N1VOLTED6/AG2T1OR7/X5IF7/O5T8/N5O8/E2VISIE7 AEEHLOY/ 306/200 0",
+    "addmoves 1D HAYSEL, 1G SHALEY",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-a-15": [
+    "cgp J2HAYSEL6/E5U8/E3Q1B8/DE1MI1s8/1N1IN1P8/1A1A2A8/1C1OM1C8/STOWAGES7/1I2G2W7/1N1VOLTED6/AG2T1OR7/X4DIF7/O4IT8/N4BO8/E2VISIE7 AAAEKNO/ 354/232 0",
+    "addmoves B13 KOA, 5G POAKA",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-b-2": [
+    "cgp 15/15/15/15/15/15/15/7SWERF3/15/15/15/15/15/15/15 ADLOTTV/ 0/30 0",
+    "addmoves 9H TOD, J7 VELDT",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-b-6": [
+    "cgp 7S7/7T7/7O7/7W7/7A7/7G7/7E1V5/7SWERF3/9L5/9D3H1/9TOITOI/13O1/13V1/13E1/15 AIIMNOO/ 25/166 0",
+    "addmoves 15K AMINO, 15K IMINO",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-b-10": [
+    "cgp 7S7/7T7/7O7/7W7/6QADIS4/5JIG7/7E1V5/7SWERF2N/9L4G/9D3HA/9TOITOI/13OO/13V1/13E1/10IMINO ?ACCEGT/ 96/234 0",
+    "addmoves L8 FECIT, 7C CECA",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p60-b-14": [
+    "cgp 7S7/7TA6/7OX6/7WE6/6QADIS4/5JIG7/2CECA1E1V5/2A4SWERF2N/2Y6L4G/2E6D1G1HA/2N6TOITOI/2N8M1OO/2E8P1V1/13E1/10IMINO ?ABFSTU/ 134/310 0",
+    "addmoves 1A tUBFASTS, 1A TUBFAStS",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-a-13": [
+    "cgp ZEA2BICEP5/1ARRAY2WAXERS1/4V7A2/3KI7T2/3OD7T2/3T8L2/2JO1QI5I2/1COWFISH4N2/2L9E2/2T12/2I4V7/UNEDIBLe7/2R4G7/7I7/7E7 EFGNNPT/ 264/288 0",
+    "addmoves L1 PENE, L1 FETE",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-a-15": [
+    "cgp ZEA2BICEP1P3/1ARRAY2WAXERS1/4V6NA2/3KI6ET2/3OD7T2/3T8L2/2JO1QI5I2/1COWFISH4N2/2L9EM1/2T10O1/2I4V5I1/UNEDIBLe5N1/2R4G5E1/7I5A1/7E5U1 AEFGNTT/ 288/364 0",
+    "addmoves O13 FAG, O5 FATTEN",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-a-17": [
+    "cgp ZEA2BICEP1P3/1ARRAY2WAXERS1/4V6NA2/3KI6ET2/3OD7T2/3T8L1L/2JO1QI5I1O/1COWFISH4N1U/2L9EMS/2T10OE/2I4V5I1/UNEDIBLe5N1/2R4G5EF/7I5AA/7E5UG ADEGNTT/ 325/386 0",
+    "addmoves M11 GAT, M11 GAD",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-b-12": [
+    "cgp 5NERVY5/1AVIZE9/4A10/3KI10/3OD10/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I14/C14 AEILNOU/ 269/256 0",
+    "addmoves 2J EOLIAN, 2J AULOI",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-b-14": [
+    "cgp 5NERVY5/1AVIZE3AULOI1/4A10/3KI10/3OD10/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I8WEEST1/C14 EEELMNU/ 290/307 0",
+    "addmoves 15F EMULE, 15H NEELE",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-b-16": [
+    "cgp 5NERVY5/1AVIZE3AULOI1/4A10/3KI10/3OD3FANG3/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I8WEEST1/C4EMULE5 ENNOOSS/ 317/337 0",
+    "addmoves 7I NEON, 3K NOON",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p63-b-18": [
+    "cgp 5NERVY5/1AVIZE3AULOI1/4A5NOON1/3KI10/3OD3FANG3/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I8WEEST1/C4EMULE1APED AEEOSSU/ 335/372 0",
+    "addmoves 7I EE, B11 ONUS",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p68-a-3": [
+    "cgp 15/15/15/15/15/15/7V7/7I7/7L7/7D7/4GONEF6/15/15/15/15 ABCOORT/ 16/27 0",
+    "addmoves 12A CARBO, 10F BOD",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p68-a-9": [
+    "cgp 15/15/15/15/5AnTICKED2/9H5/7V1E5/7I1DOWNER/7L1E5/5BOD1R5/4GONEFS5/3YU10/2CAPUT8/15/15 ALNPSTY/ 113/201 0",
+    "addmoves 6B PANTY, 6B PLATY",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p68-b-10": [
+    "cgp 15/15/15/9C5/9AD4/9YU4/10C3D/4VILD2T3A/5FOEHNS3K/7BOO4E/7EYRE3r/10TUP1I/11RAWN/14G/15 ?IMRRSS/ 180/106 0",
+    "addmoves 12D SMIRS, E5 MIRV",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p68-b-18": [
+    "cgp 13NU/13AD/8Q4IO/4ALTRICEs1V1/9AD2E1/9YU2T1/10C1XED/4VILD2T1I1A/5FOEHNS3K/7BOO4E/7EYRE3r/3SMIRS2TUP1I/11RAWN/6LEPTINS1G/7ROO5 AAEENOZ/ 328/309 0",
+    "addmoves N10 ZE, N10 ZA",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-a-1": [
+    "cgp 15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 AAGLMPR/ 0/0 0",
+    "addmoves H8 GRAMPA, 8H GLAMP",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-a-9": [
+    "cgp 15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/JURAT2EE6/4T2EX6/7ZO6/PUNITIVE7 AEEEFIO/ 191/173 0",
+    "addmoves C9 FIERE, 11J EE",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-a-13": [
+    "cgp 15/15/15/R14/E14/B14/U14/YO5GLAMP3/1OF1B3IWI4/1HI1ROASTER4/2E1I2N7/JURAT1FEE6/2E1T1YEX6/7ZO6/PUNITIVE7 ADEILMO/ 247/256 0",
+    "addmoves 11J DOMAL, 14H ZOOIDAL",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-b-2": [
+    "cgp 15/15/15/15/15/15/15/7GLAMP3/15/15/15/15/15/15/15 IIINPTW/ 0/26 0",
+    "addmoves 9I IWI, L8 PIPIT",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-b-4": [
+    "cgp 15/15/15/15/15/15/15/7GLAMP3/8IWI4/4ROASTER4/15/15/15/15/15 BIINPTT/ 19/103 0",
+    "addmoves E9 BRITT, 11K INT",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-b-12": [
+    "cgp 15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/JURAT2E7/4T1FEHME4/1YEX3ZOEAE3/PUNITIVE3FUBS ADENORY/ 220/243 0",
+    "addmoves 11J DYNE, 11J DOY",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ],
+  "p69-b-18": [
+    "cgp 15/15/3N11/3I11/3R11/3L10C/2KI10O/2EE3GLAMP2N/2W1B3IWI3G/2L1ROASTER2HA/2E1I2N1DOY1OE/JURAT2E3OLID/4T1FEHME4/1YEX3ZOEAE3/PUNITIVE3FUBS ??AGNNR/ 309/319 0",
+    "addmoves H1 eNRAGiNG, H1 wRANGiNG",
+    "sim -plies 4 -iterations 2400 -sr rr -scond none -threads 1 -seed 1831"
+  ]
+}

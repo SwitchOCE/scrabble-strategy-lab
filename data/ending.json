@@ -1,0 +1,826 @@
+{
+  "position": {
+    "board": ".....ThIRDING...........E..............S..............M....U.........i....L.........N...ZE........NE..HEXJOTA...WE...ES.AUE.T.VAPED..T.R.WARB.N.FOUDS....QI..E....O....EULOGY.OTITIC..AALII....FY.R..REO........IOMAN..........OP",
+    "rack": "ADEGNSV",
+    "bag": 1,
+    "scores": [
+      370,
+      314
+    ],
+    "unseen": "ABCHIKLR",
+    "history": [
+      [
+        "You",
+        "H8 WANEY",
+        30
+      ],
+      [
+        "Opponent",
+        "12C EULOG.",
+        20
+      ],
+      [
+        "You",
+        "D11 Q.A",
+        12
+      ],
+      [
+        "Opponent",
+        "E9 TRI.LO",
+        36
+      ],
+      [
+        "You",
+        "10C WA.B",
+        28
+      ],
+      [
+        "Opponent",
+        "13C A..II",
+        22
+      ],
+      [
+        "You",
+        "9G V.PED",
+        18
+      ],
+      [
+        "Opponent",
+        "10J FOU",
+        30
+      ],
+      [
+        "You",
+        "M10 DOTY",
+        24
+      ],
+      [
+        "Opponent",
+        "12J OTI.IC",
+        22
+      ],
+      [
+        "You",
+        "N6 ZESTS",
+        47
+      ],
+      [
+        "Opponent",
+        "O4 ULEX",
+        32
+      ],
+      [
+        "You",
+        "O12 .ROP",
+        24
+      ],
+      [
+        "Opponent",
+        "M7 HE",
+        28
+      ],
+      [
+        "You",
+        "14C RE.",
+        20
+      ],
+      [
+        "Opponent",
+        "9A AUE",
+        10
+      ],
+      [
+        "You",
+        "8A JOTA",
+        71
+      ],
+      [
+        "Opponent",
+        "13L F.",
+        13
+      ],
+      [
+        "You",
+        "15A MAN",
+        19
+      ],
+      [
+        "Opponent",
+        "A8 ..R",
+        10
+      ],
+      [
+        "You",
+        "N14 IO",
+        12
+      ],
+      [
+        "Opponent",
+        "I7 NE.",
+        11
+      ],
+      [
+        "You",
+        "J1 DESMiNE",
+        65
+      ],
+      [
+        "Opponent",
+        "1F ThIR.ING",
+        80
+      ]
+    ],
+    "moves": [
+      {
+        "id": "64209",
+        "pos": "4F",
+        "word": "GADSMEN",
+        "score": 26,
+        "new": {
+          "50": "G",
+          "51": "A",
+          "52": "D",
+          "53": "S",
+          "55": "E",
+          "56": "N"
+        },
+        "leave": "V"
+      },
+      {
+        "id": "96182",
+        "pos": "5F",
+        "word": "EVADiNG",
+        "score": 22,
+        "new": {
+          "65": "E",
+          "66": "V",
+          "67": "A",
+          "68": "D",
+          "70": "N",
+          "71": "G"
+        },
+        "leave": "S"
+      },
+      {
+        "id": "39876",
+        "pos": "N2",
+        "word": "VAG",
+        "score": 17,
+        "new": {
+          "28": "V",
+          "43": "A",
+          "58": "G"
+        },
+        "leave": "DENS"
+      }
+    ]
+  },
+  "replies": {
+    "5F EVADiNG": {
+      "A": {
+        "total": 303,
+        "certified": 303,
+        "unknown": 0,
+        "lowest": 64,
+        "bingos": []
+      },
+      "B": {
+        "total": 642,
+        "certified": 642,
+        "unknown": 0,
+        "lowest": 59,
+        "bingos": []
+      },
+      "C": {
+        "total": 656,
+        "certified": 656,
+        "unknown": 0,
+        "lowest": 44,
+        "bingos": []
+      },
+      "H": {
+        "total": 647,
+        "certified": 647,
+        "unknown": 0,
+        "lowest": 78,
+        "bingos": []
+      },
+      "I": {
+        "total": 509,
+        "certified": 509,
+        "unknown": 0,
+        "lowest": 65,
+        "bingos": []
+      },
+      "K": {
+        "total": 692,
+        "certified": 692,
+        "unknown": 0,
+        "lowest": 60,
+        "bingos": []
+      },
+      "L": {
+        "total": 621,
+        "certified": 621,
+        "unknown": 0,
+        "lowest": 1,
+        "bingos": [
+          {
+            "reply": "3D BRACKISH",
+            "margin": 1,
+            "out": true
+          }
+        ]
+      },
+      "R": {
+        "total": 548,
+        "certified": 548,
+        "unknown": 0,
+        "lowest": 1,
+        "bingos": [
+          {
+            "reply": "3D BLACKISH",
+            "margin": 1,
+            "out": true
+          }
+        ]
+      }
+    },
+    "4F GADSMEN": {
+      "A": {
+        "total": 227,
+        "certified": 227,
+        "unknown": 0,
+        "lowest": 84,
+        "bingos": []
+      },
+      "B": {
+        "total": 458,
+        "certified": 0,
+        "unknown": 458,
+        "lowest": null,
+        "bingos": []
+      },
+      "C": {
+        "total": 503,
+        "certified": 322,
+        "unknown": 181,
+        "lowest": 73,
+        "bingos": []
+      },
+      "H": {
+        "total": 471,
+        "certified": 3,
+        "unknown": 468,
+        "lowest": 118,
+        "bingos": []
+      },
+      "I": {
+        "total": 338,
+        "certified": 338,
+        "unknown": 0,
+        "lowest": 65,
+        "bingos": []
+      },
+      "K": {
+        "total": 487,
+        "certified": 0,
+        "unknown": 487,
+        "lowest": null,
+        "bingos": []
+      },
+      "L": {
+        "total": 449,
+        "certified": 304,
+        "unknown": 145,
+        "lowest": 63,
+        "bingos": []
+      },
+      "R": {
+        "total": 421,
+        "certified": 421,
+        "unknown": 0,
+        "lowest": 53,
+        "bingos": []
+      }
+    },
+    "N2 VAG": {
+      "A": {
+        "total": 241,
+        "certified": 0,
+        "unknown": 241,
+        "lowest": null,
+        "bingos": []
+      },
+      "B": {
+        "total": 540,
+        "certified": 0,
+        "unknown": 540,
+        "lowest": null,
+        "bingos": []
+      },
+      "C": {
+        "total": 548,
+        "certified": 0,
+        "unknown": 548,
+        "lowest": null,
+        "bingos": []
+      },
+      "H": {
+        "total": 546,
+        "certified": 0,
+        "unknown": 546,
+        "lowest": null,
+        "bingos": []
+      },
+      "I": {
+        "total": 410,
+        "certified": 0,
+        "unknown": 410,
+        "lowest": null,
+        "bingos": []
+      },
+      "K": {
+        "total": 545,
+        "certified": 0,
+        "unknown": 545,
+        "lowest": null,
+        "bingos": []
+      },
+      "L": {
+        "total": 518,
+        "certified": 1,
+        "unknown": 517,
+        "lowest": -12,
+        "bingos": [
+          {
+            "reply": "3D BRACKISH",
+            "margin": -12,
+            "out": true
+          }
+        ]
+      },
+      "R": {
+        "total": 472,
+        "certified": 1,
+        "unknown": 471,
+        "lowest": -12,
+        "bingos": [
+          {
+            "reply": "3D BLACKISH",
+            "margin": -12,
+            "out": true
+          }
+        ]
+      }
+    }
+  },
+  "trap": {
+    "sequence": [
+      [
+        "3J",
+        "SH",
+        10
+      ],
+      [
+        "I3",
+        "ASK",
+        20
+      ],
+      [
+        "5I",
+        "KiR",
+        24
+      ],
+      [
+        "O3",
+        "CULEX",
+        14
+      ],
+      [
+        "A8",
+        "JARL",
+        11
+      ],
+      [
+        "K9",
+        "DOIT",
+        10
+      ]
+    ],
+    "positions": 37,
+    "paths": [
+      {
+        "history": [
+          "G3 BA",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "G4 AB",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "D7 BA",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "7I NEB",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -10
+      },
+      {
+        "history": [
+          "8L BES",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -7
+      },
+      {
+        "history": [
+          "J12 OB",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "G12 GIB",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -9
+      },
+      {
+        "history": [
+          "15M BOP",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "G3 BA",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "G4 AB",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "D7 BA",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "7I NEB",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -10
+      },
+      {
+        "history": [
+          "Pass",
+          "8L BES",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -7
+      },
+      {
+        "history": [
+          "Pass",
+          "J12 OB",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "G12 GIB",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -9
+      },
+      {
+        "history": [
+          "Pass",
+          "15M BOP",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "G3 BA",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "G4 AB",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "D7 BA",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "7I NEB",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -10
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "8L BES",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -7
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "J12 OB",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "G12 GIB",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -9
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "15M BOP",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "G3 BA",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "G4 AB",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "D7 BA",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "7I NEB",
+          "Pass"
+        ],
+        "margin": -10
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "8L BES",
+          "Pass"
+        ],
+        "margin": -7
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "J12 OB",
+          "Pass"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "G12 GIB",
+          "Pass"
+        ],
+        "margin": -9
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "15M BOP",
+          "Pass"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "G3 BA"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "G4 AB"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "D7 BA"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "7I NEB"
+        ],
+        "margin": -10
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "8L BES"
+        ],
+        "margin": -7
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "J12 OB"
+        ],
+        "margin": -11
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "G12 GIB"
+        ],
+        "margin": -9
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "15M BOP"
+        ],
+        "margin": -8
+      },
+      {
+        "history": [
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass",
+          "Pass"
+        ],
+        "margin": -21
+      }
+    ],
+    "best": -7
+  }
+}

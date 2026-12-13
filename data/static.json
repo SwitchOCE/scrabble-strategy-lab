@@ -1,0 +1,3427 @@
+[
+ {
+  "id": "p58-a-01",
+  "bag": 86,
+  "category": "more points",
+  "astra": {
+   "play": "8D GARUDA",
+   "score": 20,
+   "leave": "E"
+  },
+  "hasty": {
+   "play": "8H AGUED",
+   "score": 18,
+   "leave": "AR"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 AADEGRU/ 0/0 0",
+  "addmoves": "8D GARUDA, 8H AGUED",
+  "four": [
+   49.48,
+   50.36
+  ]
+ },
+ {
+  "id": "p58-a-02",
+  "bag": 75,
+  "category": "same",
+  "astra": {
+   "play": "H8 DEcEASES",
+   "score": 77,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "H8 DEcEASES",
+   "score": 77,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/8BOFFO2/3GARUDA6/15/15/15/15/15/15/15 ?AEEESS/ 20/24 0"
+ },
+ {
+  "id": "p58-a-03",
+  "bag": 64,
+  "category": "same",
+  "astra": {
+   "play": "F7 ARIKI",
+   "score": 19,
+   "leave": "AIR"
+  },
+  "hasty": {
+   "play": "F7 ARIKI",
+   "score": 19,
+   "leave": "AIR"
+  },
+  "cgp": "15/15/15/15/15/9BEET2/8BOFFO2/3GARUDA6/7E7/7c7/7E7/7A7/7S7/7E7/7S7 AAIIIKR/ 97/58 0"
+ },
+ {
+  "id": "p58-a-04",
+  "bag": 56,
+  "category": "same",
+  "astra": {
+   "play": "K5 REFALLEN",
+   "score": 44,
+   "leave": "I"
+  },
+  "hasty": {
+   "play": "K5 REFALLEN",
+   "score": 44,
+   "leave": "I"
+  },
+  "cgp": "15/15/15/15/15/9BEET2/4PA2BOFFO2/3GARUDA6/4GI1E7/4OK1c7/4DI1E7/7A7/7S7/7E7/7S7 AEILLNR/ 116/95 0"
+ },
+ {
+  "id": "p58-a-05",
+  "bag": 47,
+  "category": "more points",
+  "astra": {
+   "play": "8M CAZ",
+   "score": 47,
+   "leave": "IINY"
+  },
+  "hasty": {
+   "play": "14B CYANIZE",
+   "score": 46,
+   "leave": "I"
+  },
+  "cgp": "15/15/15/15/10R4/9BEET2/4PA2BOFFO2/3GARUDA1A4/4GI1E2L4/4OK1c2LO3/4DI1E2EX3/7A2NO3/7S7/7E7/7S7 ACIINYZ/ 160/130 0",
+  "addmoves": "8M CAZ, 14B CYANIZE",
+  "four": [
+   68.44,
+   75.22
+  ],
+  "six": [
+   68.09,
+   75.53
+  ]
+ },
+ {
+  "id": "p58-a-06",
+  "bag": 39,
+  "category": "more points",
+  "astra": {
+   "play": "A10 ENJOIN",
+   "score": 39,
+   "leave": "IY"
+  },
+  "hasty": {
+   "play": "M10 YONI",
+   "score": 33,
+   "leave": "EIN"
+  },
+  "cgp": "15/15/15/15/10R4/9BEET2/4PA2BOFFO2/3GARUDA1A1CAZ/4GI1E2L4/4OK1c2LO3/4DI1E2EX3/JUVES2A2NO3/7S7/7E7/7S7 EIINNOY/ 207/186 0",
+  "addmoves": "A10 ENJOIN, M10 YONI",
+  "four": [
+   66.42,
+   65.5
+  ]
+ },
+ {
+  "id": "p58-a-07",
+  "bag": 27,
+  "category": "same",
+  "astra": {
+   "play": "A5 WHEY",
+   "score": 66,
+   "leave": "IIL"
+  },
+  "hasty": {
+   "play": "A5 WHEY",
+   "score": 66,
+   "leave": "IIL"
+  },
+  "cgp": "15/15/15/1M13/1O8R4/1O7BEET2/1T2PA2BOFFO2/1E1GARUDA1A1CAZ/1S2GI1E2L4/ET2OK1c2LO3/N3DI1E2EX3/JUVES2A2NO3/O6S7/I6E7/N6S7 EHIILWY/ 246/253 0"
+ },
+ {
+  "id": "p58-a-08",
+  "bag": 16,
+  "category": "same",
+  "astra": {
+   "play": "14J QI",
+   "score": 64,
+   "leave": "AILLV"
+  },
+  "hasty": {
+   "play": "14J QI",
+   "score": 64,
+   "leave": "AILLV"
+  },
+  "cgp": "15/15/15/1M13/WO8R4/HO7BEET2/ET2PA2BOFFO2/YE1GARUDA1A1CAZ/1S2GI1E2L4/ET2OK1c2LO3/N3DI1E2EX3/JUVES2A2NO3/O6S7/I6E7/N2RAINSUIT4 AIILLQV/ 312/312 0"
+ },
+ {
+  "id": "p58-a-09",
+  "bag": 9,
+  "category": "same",
+  "astra": {
+   "play": "N8 ALLAtIVE",
+   "score": 74,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "N8 ALLAtIVE",
+   "score": 74,
+   "leave": ""
+  },
+  "cgp": "15/2U12/2N12/1MM12/WOE7R4/HOW6BEET2/ET2PA2BOFFO2/YE1GARUDA1A1CAZ/1S2GI1E2L4/ET2OK1c2LO3/N3DI1E2EX3/JUVES2A2NO3/O6S7/I6E1QI4/N2RAINSUIT4 ?AEILLV/ 376/353 0"
+ },
+ {
+  "id": "p58-b-01",
+  "bag": 81,
+  "category": "same",
+  "astra": {
+   "play": "L3 BOFFED",
+   "score": 30,
+   "leave": "BO"
+  },
+  "hasty": {
+   "play": "L3 BOFFED",
+   "score": 30,
+   "leave": "BO"
+  },
+  "cgp": "15/15/15/15/15/15/15/7AGUED3/15/15/15/15/15/15/15 BBEFFOO/ 0/18 0"
+ },
+ {
+  "id": "p58-b-02",
+  "bag": 71,
+  "category": "same",
+  "astra": {
+   "play": "N1 OUTBEG",
+   "score": 53,
+   "leave": "E"
+  },
+  "hasty": {
+   "play": "N1 OUTBEG",
+   "score": 53,
+   "leave": "E"
+  },
+  "cgp": "15/15/11BA2/11OR2/11FE2/11FA2/11ES2/7AGUED3/15/15/15/15/15/15/15 BEEGOTU/ 30/53 0"
+ },
+ {
+  "id": "p58-b-03",
+  "bag": 58,
+  "category": "same",
+  "astra": {
+   "play": "N10 POOED",
+   "score": 42,
+   "leave": "OS"
+  },
+  "hasty": {
+   "play": "N10 POOED",
+   "score": 42,
+   "leave": "OS"
+  },
+  "cgp": "13O1/13U1/11BAT1/11ORB1/11FEE1/11FAGs/11ES1A/7AGUED2I/14K/14E/14I/14S/15/15/15 DEOOOPS/ 83/143 0"
+ },
+ {
+  "id": "p58-b-04",
+  "bag": 46,
+  "category": "more points",
+  "astra": {
+   "play": "J6 JEUX",
+   "score": 34,
+   "leave": "OSTV"
+  },
+  "hasty": {
+   "play": "2F VOX",
+   "score": 30,
+   "leave": "EJST"
+  },
+  "cgp": "7ALLERION/13U1/11BAT1/11ORB1/11FEE1/11FAGs/11ES1A/7AGUED2I/14K/13PE/13OI/13OS/13E1/13D1/15 EJOSTVX/ 125/274 0",
+  "addmoves": "J6 JEUX, 2F VOX",
+  "four": [
+   3.27,
+   3.58
+  ]
+ },
+ {
+  "id": "p58-b-05",
+  "bag": 40,
+  "category": "same",
+  "astra": {
+   "play": "M9 VOM",
+   "score": 22,
+   "leave": "OSST"
+  },
+  "hasty": {
+   "play": "M9 VOM",
+   "score": 22,
+   "leave": "OSST"
+  },
+  "cgp": "7ALLERION/13U1/11BAT1/11ORB1/11FEE1/9J1FAGs/9E1ES1A/7AGUED2I/9X4K/13PE/13OI/13OS/12ZE1/12ID1/12N2 MOOSSTV/ 159/323 0"
+ },
+ {
+  "id": "p58-b-06",
+  "bag": 35,
+  "category": "same",
+  "astra": {
+   "play": "15H TOUTON",
+   "score": 21,
+   "leave": "SS"
+  },
+  "hasty": {
+   "play": "15H TOUTON",
+   "score": 21,
+   "leave": "SS"
+  },
+  "cgp": "7ALLERION/13U1/11BAT1/11ORB1/11FEE1/9J1FAGs/8YE1ES1A/7AGUED2I/8OX2V1K/12OPE/12MOI/13OS/12ZE1/12ID1/12N2 OOSSTTU/ 181/354 0"
+ },
+ {
+  "id": "p58-b-07",
+  "bag": 28,
+  "category": "more points",
+  "astra": {
+   "play": "14J NITID",
+   "score": 16,
+   "leave": "IRSS"
+  },
+  "hasty": {
+   "play": "13K SIZE",
+   "score": 13,
+   "leave": "INRST"
+  },
+  "cgp": "7ALLERION/13U1/11BAT1/11ORB1/11FEE1/9J1FAGs/7LYE1ES1A/7AGUED2I/7WOX2V1K/12OPE/12MOI/13OS/12ZE1/12ID1/7TOUTON2 IINRSST/ 202/379 0",
+  "addmoves": "14J NITID, 13K SIZE",
+  "four": [
+   0.43,
+   0.36
+  ]
+ },
+ {
+  "id": "p58-b-08",
+  "bag": 20,
+  "category": "placement",
+  "astra": {
+   "play": "E7 NARCISSI",
+   "score": 70,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "2B RAISINS",
+   "score": 70,
+   "leave": ""
+  },
+  "cgp": "7ALLERION/13U1/11BAT1/11ORB1/11FEE1/9J1FAGs/7LYE1ES1A/7AGUED2I/7WOX2V1K/4CHINE3OPE/12MOI/13OS/12ZE1/9NITID1/7TOUTON2 AIINRSS/ 218/412 0",
+  "addmoves": "E7 NARCISSI, 2B RAISINS",
+  "four": [
+   0.44,
+   0.19
+  ]
+ },
+ {
+  "id": "p58-b-09",
+  "bag": 11,
+  "category": "same",
+  "astra": {
+   "play": "D3 WARMUP",
+   "score": 41,
+   "leave": "E"
+  },
+  "hasty": {
+   "play": "D3 WARMUP",
+   "score": 41,
+   "leave": "E"
+  },
+  "cgp": "7ALLERION/13U1/11BAT1/11ORB1/11FEE1/9J1FAGs/4N2LYE1ES1A/4A2AGUED2I/4R2WOX2V1K/4CHINE3OPE/4I7MOI/4S8OS/4S2Q4ZE1/4I2A1NITID1/7TOUTON2 AEMPRUW/ 288/424 0"
+ },
+ {
+  "id": "p59-a-01",
+  "bag": 86,
+  "category": "same",
+  "astra": {
+   "play": "Exchange LNTWW",
+   "score": 0,
+   "leave": "?X"
+  },
+  "hasty": {
+   "play": "Exchange LNTWW",
+   "score": 0,
+   "leave": "?X"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 ?LNTWWX/ 0/0 0"
+ },
+ {
+  "id": "p59-a-02",
+  "bag": 81,
+  "category": "same",
+  "astra": {
+   "play": "9G VAX",
+   "score": 44,
+   "leave": "?RST"
+  },
+  "hasty": {
+   "play": "9G VAX",
+   "score": 44,
+   "leave": "?RST"
+  },
+  "cgp": "15/15/15/15/15/15/15/7LOUED3/15/15/15/15/15/15/15 ?ARSTVX/ 0/16 0"
+ },
+ {
+  "id": "p59-a-03",
+  "bag": 71,
+  "category": "placement",
+  "astra": {
+   "play": "K4 FRISEtTE",
+   "score": 99,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "K4 FRISETtE",
+   "score": 99,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/7LOUED3/6VAX2E3/11O3/11D3/11A3/11T3/11E3/11S3 ?EFIRST/ 44/88 0",
+  "addmoves": "K4 FRISEtTE, K4 FRISETtE",
+  "four": [
+   62.71,
+   62.69
+  ]
+ },
+ {
+  "id": "p59-a-04",
+  "bag": 58,
+  "category": "same",
+  "astra": {
+   "play": "14E GREWSOME",
+   "score": 68,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "14E GREWSOME",
+   "score": 68,
+   "leave": ""
+  },
+  "cgp": "11B3/11A3/11L3/10FE3/10RE3/10IN3/10S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/11T3/11E3/11S3 EGMORSW/ 143/124 0"
+ },
+ {
+  "id": "p59-a-05",
+  "bag": 49,
+  "category": "same",
+  "astra": {
+   "play": "15A PILAU",
+   "score": 27,
+   "leave": "AI"
+  },
+  "hasty": {
+   "play": "15A PILAU",
+   "score": 27,
+   "leave": "AI"
+  },
+  "cgp": "11B3/11A3/11L3/10FE3/10RE3/10IN3/10S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/7I3T3/4GREWSOME3/7I3S3 AAIILPU/ 211/142 0"
+ },
+ {
+  "id": "p59-a-06",
+  "bag": 40,
+  "category": "same",
+  "astra": {
+   "play": "2B URANIDE",
+   "score": 72,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "2B URANIDE",
+   "score": 72,
+   "leave": ""
+  },
+  "cgp": "7NIQAB3/11A3/11L3/10FE3/10RE3/10IN3/10S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/7I3T3/4GREWSOME3/PILAU2I3S3 ADEINRU/ 238/190 0"
+ },
+ {
+  "id": "p59-a-07",
+  "bag": 29,
+  "category": "same",
+  "astra": {
+   "play": "5C TYPIFY",
+   "score": 34,
+   "leave": "CE"
+  },
+  "hasty": {
+   "play": "5C TYPIFY",
+   "score": 34,
+   "leave": "CE"
+  },
+  "cgp": "3H3NIQAB3/1URANIDE3A3/3R7L3/3R6FE3/3Y6RE3/10IN3/10S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/7I3T3/4GREWSOME3/PILAU2I3S3 CEFIPTY/ 310/220 0"
+ },
+ {
+  "id": "p59-a-08",
+  "bag": 19,
+  "category": "same",
+  "astra": {
+   "play": "C1 CROUTE",
+   "score": 29,
+   "leave": "?EG"
+  },
+  "hasty": {
+   "play": "C1 CROUTE",
+   "score": 29,
+   "leave": "?EG"
+  },
+  "cgp": "3H3NIQAB3/1URANIDE3AR2/3R7LO2/3R6FET2/2TYPIFY2REO2/10INN2/10S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/7I3T3/4GREWSOME3/PILAU2I3S3 ?CEEGOU/ 344/248 0"
+ },
+ {
+  "id": "p59-a-09",
+  "bag": 12,
+  "category": "more points",
+  "astra": {
+   "play": "B6 ZEN",
+   "score": 63,
+   "leave": "?GHW"
+  },
+  "hasty": {
+   "play": "B6 ZE",
+   "score": 62,
+   "leave": "?GHNW"
+  },
+  "cgp": "2CH3NIQAB3/1URANIDE3AR2/2OR7LO2/2UR6FET2/2TYPIFY2REO2/2E7INN2/6JAB1S4/7LOUED3/6VAX1tE3/10TO3/10ED3/11A3/7I3T3/4GREWSOME3/PILAU2I3S3 ?EGHNWZ/ 373/289 0",
+  "addmoves": "B6 ZEN, B6 ZE",
+  "four": [
+   99.66,
+   99.78
+  ]
+ },
+ {
+  "id": "p59-a-10",
+  "bag": 3,
+  "category": "more points",
+  "astra": {
+   "play": "15J WaSHES",
+   "score": 41,
+   "leave": "GT"
+  },
+  "hasty": {
+   "play": "N2 EWT",
+   "score": 31,
+   "leave": "?GHS"
+  },
+  "cgp": "2CH3NIQAB3/1URANIDE3AR2/2OR7LO2/2UR6FET2/2TYPIFY2REO2/1ZE7INN2/ME4JAB1S4/ON5LOUED3/V5VAX1tE3/I9TO3/N9ED3/G10A3/7I3T3/4GREWSOME3/PILAU2I3S3 ?EGHSTW/ 436/341 0",
+  "addmoves": "15J WaSHES, N2 EWT",
+  "four": [
+   100.0,
+   98.13
+  ]
+ },
+ {
+  "id": "p59-b-01",
+  "bag": 86,
+  "category": "placement",
+  "astra": {
+   "play": "H8 LOUED",
+   "score": 16,
+   "leave": "EE"
+  },
+  "hasty": {
+   "play": "8H LOUED",
+   "score": 16,
+   "leave": "EE"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 DEEELOU/ 0/0 1",
+  "addmoves": "H8 LOUED, 8H LOUED",
+  "four": [
+   45.47,
+   45.46
+  ]
+ },
+ {
+  "id": "p59-b-02",
+  "bag": 78,
+  "category": "same",
+  "astra": {
+   "play": "12H DEODATES",
+   "score": 72,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "12H DEODATES",
+   "score": 72,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/8V6/7LA6/7OX6/7U7/7E7/7D7/15/15/15 ADEEOST/ 16/44 0"
+ },
+ {
+  "id": "p59-b-03",
+  "bag": 64,
+  "category": "same",
+  "astra": {
+   "play": "12A BALEEN",
+   "score": 36,
+   "leave": "A"
+  },
+  "hasty": {
+   "play": "12A BALEEN",
+   "score": 36,
+   "leave": "A"
+  },
+  "cgp": "15/15/15/15/15/15/8V6/7LA6/7OX6/7U7/3FRISETtE4/7DEODATES/15/15/15 AABEELN/ 88/143 0"
+ },
+ {
+  "id": "p59-b-04",
+  "bag": 51,
+  "category": "same",
+  "astra": {
+   "play": "8M IWI",
+   "score": 18,
+   "leave": "AINRT"
+  },
+  "hasty": {
+   "play": "8M IWI",
+   "score": 18,
+   "leave": "AINRT"
+  },
+  "cgp": "15/15/15/15/13G1/13R1/8V4E1/7LA4W1/7OX4S1/7U5O1/3FRISETtE2M1/BALEEN1DEODATES/15/15/15 AIIINRT/ 124/211 0"
+ },
+ {
+  "id": "p59-b-05",
+  "bag": 44,
+  "category": "same",
+  "astra": {
+   "play": "A8 NIQAB",
+   "score": 48,
+   "leave": "NRT"
+  },
+  "hasty": {
+   "play": "A8 NIQAB",
+   "score": 48,
+   "leave": "NRT"
+  },
+  "cgp": "14P/14I/14L/14A/13GU/13R1/8V4E1/7LA3IWI/7OX4S1/7U5O1/3FRISETtE2M1/BALEEN1DEODATES/15/15/15 AINNQRT/ 142/238 0"
+ },
+ {
+  "id": "p59-b-06",
+  "bag": 33,
+  "category": "same",
+  "astra": {
+   "play": "4A HARRY",
+   "score": 30,
+   "leave": "NRT"
+  },
+  "hasty": {
+   "play": "4A HARRY",
+   "score": 30,
+   "leave": "NRT"
+  },
+  "cgp": "14P/1U12I/1R12L/1A12A/1N11GU/1I11R1/1D6V4E1/NE5LA3IWI/I6OX4S1/Q6U5O1/A2FRISETtE2M1/BALEEN1DEODATES/15/15/15 HNRRRTY/ 190/310 0"
+ },
+ {
+  "id": "p59-b-07",
+  "bag": 24,
+  "category": "same",
+  "astra": {
+   "play": "13B ROTON",
+   "score": 28,
+   "leave": "NV"
+  },
+  "hasty": {
+   "play": "13B ROTON",
+   "score": 28,
+   "leave": "NV"
+  },
+  "cgp": "14P/1U12I/1R2T9L/HARRY9A/1N2P8GU/1I2I8R1/1D2F3V4E1/NE2Y2LA3IWI/I6OX4S1/Q6U5O1/A2FRISETtE2M1/BALEEN1DEODATES/15/15/15 NNOORTV/ 220/344 0"
+ },
+ {
+  "id": "p59-b-08",
+  "bag": 15,
+  "category": "same",
+  "astra": {
+   "play": "G7 JAB",
+   "score": 41,
+   "leave": "ANOV"
+  },
+  "hasty": {
+   "play": "G7 JAB",
+   "score": 41,
+   "leave": "ANOV"
+  },
+  "cgp": "14P/1U12I/CROUTE8L/HARRY9A/1N2P8GU/1I2I8R1/1D2F3V4E1/NE2Y2LA3IWI/I6OX4S1/Q6U5O1/A2FRISETtE2M1/BALEEN1DEODATES/1ROTON9/15/15 AABJNOV/ 248/373 0"
+ },
+ {
+  "id": "p59-b-09",
+  "bag": 10,
+  "category": "same",
+  "astra": {
+   "play": "1G AMOVING",
+   "score": 94,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "1G AMOVING",
+   "score": 94,
+   "leave": ""
+  },
+  "cgp": "14P/1U3ZE7I/CROUTE8L/HARRY9A/1N2P8GU/1I2I8R1/1D2F1J1V4E1/NE2Y1ALA3IWI/I5BOX4S1/Q6U5O1/A2FRISETtE2M1/BALEEN1DEODATES/1ROTON9/15/15 AGIMNOV/ 289/435 0"
+ },
+ {
+  "id": "p60-a-01",
+  "bag": 86,
+  "category": "placement",
+  "astra": {
+   "play": "H8 SWERF",
+   "score": 30,
+   "leave": "GS"
+  },
+  "hasty": {
+   "play": "8H SWERF",
+   "score": 30,
+   "leave": "GS"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 EFGRSSW/ 0/0 0",
+  "addmoves": "H8 SWERF, 8H SWERF",
+  "four": [
+   56.91,
+   56.87
+  ]
+ },
+ {
+  "id": "p60-a-02",
+  "bag": 76,
+  "category": "same",
+  "astra": {
+   "play": "8A STOWAGES",
+   "score": 98,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "8A STOWAGES",
+   "score": 98,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/7S7/7W7/3VOLTED6/7R7/7F7/15/15/15 AEGOSTW/ 30/12 0"
+ },
+ {
+  "id": "p60-a-03",
+  "bag": 64,
+  "category": "more points",
+  "astra": {
+   "play": "15D VISIE",
+   "score": 36,
+   "leave": "HIO"
+  },
+  "hasty": {
+   "play": "D10 VIVO",
+   "score": 20,
+   "leave": "EHIS"
+  },
+  "cgp": "15/15/15/15/15/15/15/STOWAGES7/7W7/3VOLTED6/6OR7/6IF7/6T8/6O8/6I8 EHIIOSV/ 128/26 0",
+  "addmoves": "15D VISIE, D10 VIVO",
+  "four": [
+   89.5,
+   86.93
+  ],
+  "six": [
+   89.1,
+   86.53
+  ]
+ },
+ {
+  "id": "p60-a-04",
+  "bag": 56,
+  "category": "fewer points",
+  "astra": {
+   "play": "E3 QIN",
+   "score": 32,
+   "leave": "EHJO"
+  },
+  "hasty": {
+   "play": "C3 JOHN",
+   "score": 39,
+   "leave": "EIQ"
+  },
+  "cgp": "15/15/15/3M11/3I11/3A11/3O11/STOWAGES7/7W7/3VOLTED6/6OR7/6IF7/6T8/6O8/3VISIE7 EHIJNOQ/ 164/46 0",
+  "addmoves": "E3 QIN, C3 JOHN",
+  "four": [
+   92.37,
+   92.18
+  ]
+ },
+ {
+  "id": "p60-a-05",
+  "bag": 46,
+  "category": "same",
+  "astra": {
+   "play": "A1 JEED",
+   "score": 47,
+   "leave": "AHO"
+  },
+  "hasty": {
+   "play": "A1 JEED",
+   "score": 47,
+   "leave": "AHO"
+  },
+  "cgp": "15/15/4Q10/1E1MI10/1N1IN10/1A1A11/1C1O11/STOWAGES7/1I5W7/1N1VOLTED6/1G4OR7/6IF7/6T8/6O8/3VISIE7 ADEEHJO/ 196/111 0"
+ },
+ {
+  "id": "p60-a-06",
+  "bag": 39,
+  "category": "same",
+  "astra": {
+   "play": "A11 AXONE",
+   "score": 63,
+   "leave": "AH"
+  },
+  "hasty": {
+   "play": "A11 AXONE",
+   "score": 63,
+   "leave": "AH"
+  },
+  "cgp": "J14/E14/E3Q10/DE1MI10/1N1IN10/1A1A11/1C1OM10/STOWAGES7/1I2G2W7/1N1VOLTED6/1G2T1OR7/6IF7/6T8/6O8/3VISIE7 AAEHNOX/ 243/131 0"
+ },
+ {
+  "id": "p60-a-07",
+  "bag": 27,
+  "category": "same",
+  "astra": {
+   "play": "1D HAYSEL",
+   "score": 48,
+   "leave": "EO"
+  },
+  "hasty": {
+   "play": "1D HAYSEL",
+   "score": 48,
+   "leave": "EO"
+  },
+  "cgp": "J5S8/E5U8/E3Q1B8/DE1MI1s8/1N1IN1P8/1A1A2A8/1C1OM1C8/STOWAGES7/1I2G2W7/1N1VOLTED6/AG2T1OR7/X5IF7/O5T8/N5O8/E2VISIE7 AEEHLOY/ 306/200 0"
+ },
+ {
+  "id": "p60-a-08",
+  "bag": 19,
+  "category": "more points",
+  "astra": {
+   "play": "B13 KOA",
+   "score": 26,
+   "leave": "AAEN"
+  },
+  "hasty": {
+   "play": "5G POAKA",
+   "score": 22,
+   "leave": "AEN"
+  },
+  "cgp": "J2HAYSEL6/E5U8/E3Q1B8/DE1MI1s8/1N1IN1P8/1A1A2A8/1C1OM1C8/STOWAGES7/1I2G2W7/1N1VOLTED6/AG2T1OR7/X4DIF7/O4IT8/N4BO8/E2VISIE7 AAAEKNO/ 354/232 0",
+  "addmoves": "B13 KOA, 5G POAKA",
+  "four": [
+   99.29,
+   98.96
+  ]
+ },
+ {
+  "id": "p60-a-09",
+  "bag": 13,
+  "category": "same",
+  "astra": {
+   "play": "4G sERENATA",
+   "score": 66,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "4G sERENATA",
+   "score": 66,
+   "leave": ""
+  },
+  "cgp": "J2HAYSEL6/E5U8/E3Q1B8/DE1MI1s8/1N1IN1P8/1A1A1ZATI6/1C1OM1C8/STOWAGES7/1I2G2W7/1N1VOLTED6/AG2T1OR7/X4DIF7/OK3IT8/NO3BO8/EA1VISIE7 AAEENRT/ 380/265 0"
+ },
+ {
+  "id": "p60-b-01",
+  "bag": 81,
+  "category": "more points",
+  "astra": {
+   "play": "J7 VELDT",
+   "score": 13,
+   "leave": "AOT"
+  },
+  "hasty": {
+   "play": "J4 VOLTED",
+   "score": 12,
+   "leave": "AT"
+  },
+  "cgp": "15/15/15/15/15/15/15/7SWERF3/15/15/15/15/15/15/15 ADLOTTV/ 0/30 0",
+  "addmoves": "J7 VELDT, J4 VOLTED",
+  "four": [
+   34.07,
+   35.03
+  ]
+ },
+ {
+  "id": "p60-b-02",
+  "bag": 70,
+  "category": "placement",
+  "astra": {
+   "play": "11J TOITOI",
+   "score": 12,
+   "leave": "AI"
+  },
+  "hasty": {
+   "play": "11G TOITOI",
+   "score": 12,
+   "leave": "AI"
+  },
+  "cgp": "7S7/7T7/7O7/7W7/7A7/7G7/7E1V5/7SWERF3/9L5/9D5/9T5/15/15/15/15 AIIIOOT/ 13/128 0",
+  "addmoves": "11J TOITOI, 11G TOITOI",
+  "four": [
+   7.13,
+   7.23
+  ]
+ },
+ {
+  "id": "p60-b-03",
+  "bag": 61,
+  "category": "same",
+  "astra": {
+   "play": "15K IMINO",
+   "score": 42,
+   "leave": "AO"
+  },
+  "hasty": {
+   "play": "15K IMINO",
+   "score": 42,
+   "leave": "AO"
+  },
+  "cgp": "7S7/7T7/7O7/7W7/7A7/7G7/7E1V5/7SWERF3/9L5/9D3H1/9TOITOI/13O1/13V1/13E1/15 AIIMNOO/ 25/166 0"
+ },
+ {
+  "id": "p60-b-04",
+  "bag": 54,
+  "category": "same",
+  "astra": {
+   "play": "O8 NGAIO",
+   "score": 29,
+   "leave": "ACE"
+  },
+  "hasty": {
+   "play": "O8 NGAIO",
+   "score": 29,
+   "leave": "ACE"
+  },
+  "cgp": "7S7/7T7/7O7/7W7/7A7/5JIG7/7E1V5/7SWERF3/9L5/9D3H1/9TOITOI/13O1/13V1/13E1/10IMINO AACEGNO/ 67/193 0"
+ },
+ {
+  "id": "p60-b-05",
+  "bag": 46,
+  "category": "more points",
+  "astra": {
+   "play": "7C CECA",
+   "score": 20,
+   "leave": "?GT"
+  },
+  "hasty": {
+   "play": "L10 CIG",
+   "score": 12,
+   "leave": "?ACET"
+  },
+  "cgp": "7S7/7T7/7O7/7W7/6QADIS4/5JIG7/7E1V5/7SWERF2N/9L4G/9D3HA/9TOITOI/13OO/13V1/13E1/10IMINO ?ACCEGT/ 96/234 0",
+  "addmoves": "7C CECA, L10 CIG",
+  "four": [
+   5.81,
+   7.11
+  ]
+ },
+ {
+  "id": "p60-b-06",
+  "bag": 39,
+  "category": "same",
+  "astra": {
+   "play": "L10 GIMP",
+   "score": 18,
+   "leave": "?BST"
+  },
+  "hasty": {
+   "play": "L10 GIMP",
+   "score": 18,
+   "leave": "?BST"
+  },
+  "cgp": "7S7/7TA6/7OX6/7WE6/6QADIS4/5JIG7/2CECA1E1V5/7SWERF2N/9L4G/9D3HA/9TOITOI/13OO/13V1/13E1/10IMINO ?BGMPST/ 116/278 0"
+ },
+ {
+  "id": "p60-b-07",
+  "bag": 30,
+  "category": "placement",
+  "astra": {
+   "play": "1A tUBFASTS",
+   "score": 98,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "1A TUBFAStS",
+   "score": 98,
+   "leave": ""
+  },
+  "cgp": "7S7/7TA6/7OX6/7WE6/6QADIS4/5JIG7/2CECA1E1V5/2A4SWERF2N/2Y6L4G/2E6D1G1HA/2N6TOITOI/2N8M1OO/2E8P1V1/13E1/10IMINO ?ABFSTU/ 134/310 0",
+  "addmoves": "1A tUBFASTS, 1A TUBFAStS",
+  "four": [
+   6.41,
+   6.39
+  ]
+ },
+ {
+  "id": "p60-b-08",
+  "bag": 21,
+  "category": "same",
+  "astra": {
+   "play": "14A BIDI",
+   "score": 28,
+   "leave": "?IT"
+  },
+  "hasty": {
+   "play": "14A BIDI",
+   "score": 28,
+   "leave": "?IT"
+  },
+  "cgp": "tUBFASTS7/7TAK5/7OXO5/7WE6/6QADIS4/5JIG7/2CECA1E1V5/2A4SWERF2N/2Y6L4G/2E6D1G1HA/2N6TOITOI/2N8M1OO/2E8P1V1/13E1/10IMINO ?BDIIIT/ 232/353 0"
+ },
+ {
+  "id": "p60-b-09",
+  "bag": 13,
+  "category": "more points",
+  "astra": {
+   "play": "B10 Za",
+   "score": 64,
+   "leave": "DHILT"
+  },
+  "hasty": {
+   "play": "C1 BLITZ",
+   "score": 32,
+   "leave": "?DH"
+  },
+  "cgp": "tUBFASTS7/7TAK5/7OXO5/7WE6/6QADIS4/5JIG7/2CECA1E1V5/2A4SWERF2N/2YA5L4G/2EL5D1G1HA/2NA5TOITOI/2NE7M1OO/2E8P1V1/BIDI9E1/10IMINO ?DHILTZ/ 260/374 0",
+  "addmoves": "B10 Za, C1 BLITZ",
+  "four": [
+   3.73,
+   4.32
+  ],
+  "six": [
+   4.08,
+   3.8
+  ]
+ },
+ {
+  "id": "p60-b-10",
+  "bag": 4,
+  "category": "same",
+  "astra": {
+   "play": "15D DHUTI",
+   "score": 38,
+   "leave": "EL"
+  },
+  "hasty": {
+   "play": "15D DHUTI",
+   "score": 38,
+   "leave": "EL"
+  },
+  "cgp": "tUBFASTS7/7TAK3T1/7OXO3E1/7WE4R1/6QADIS2R1/5JIG5A1/2CECA1E1V3N1/2A4SWERF1EN/2YA5L4G/1ZEL5D1G1HA/1aNA5TOITOI/2NE7M1OO/2E8P1V1/BIDI9E1/10IMINO DEHILTU/ 324/444 0"
+ },
+ {
+  "id": "p63-a-01",
+  "bag": 86,
+  "category": "same",
+  "astra": {
+   "play": "8B COWFISH",
+   "score": 94,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "8B COWFISH",
+   "score": 94,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 CFHIOSW/ 0/0 0"
+ },
+ {
+  "id": "p63-a-02",
+  "bag": 73,
+  "category": "same",
+  "astra": {
+   "play": "7F QI",
+   "score": 26,
+   "leave": "IOOST"
+  },
+  "hasty": {
+   "play": "7F QI",
+   "score": 26,
+   "leave": "IOOST"
+  },
+  "cgp": "15/15/15/15/15/15/2J12/1COWFISH7/2L12/2T12/2I12/2E12/2R12/15/15 IIOOQST/ 94/46 0"
+ },
+ {
+  "id": "p63-a-03",
+  "bag": 64,
+  "category": "same",
+  "astra": {
+   "play": "D4 KOTOW",
+   "score": 33,
+   "leave": "GIS"
+  },
+  "hasty": {
+   "play": "D4 KOTOW",
+   "score": 33,
+   "leave": "GIS"
+  },
+  "cgp": "15/15/15/15/15/15/2J2QI8/1COWFISH7/2L12/2T12/2I12/UNEDIBLe7/2R12/15/15 GIKOOST/ 120/118 0"
+ },
+ {
+  "id": "p63-a-04",
+  "bag": 56,
+  "category": "same",
+  "astra": {
+   "play": "H11 VeGIE",
+   "score": 24,
+   "leave": "AIS"
+  },
+  "hasty": {
+   "play": "H11 VeGIE",
+   "score": 24,
+   "leave": "AIS"
+  },
+  "cgp": "15/4A10/4V10/3KI10/3OD10/3T11/2JO1QI8/1COWFISH7/2L12/2T12/2I12/UNEDIBLe7/2R12/15/15 AEGIISV/ 153/146 0"
+ },
+ {
+  "id": "p63-a-05",
+  "bag": 48,
+  "category": "same",
+  "astra": {
+   "play": "1F BICEP",
+   "score": 40,
+   "leave": "AS"
+  },
+  "hasty": {
+   "play": "1F BICEP",
+   "score": 40,
+   "leave": "AS"
+  },
+  "cgp": "15/1ARRAY9/4V10/3KI10/3OD10/3T11/2JO1QI8/1COWFISH7/2L12/2T12/2I4V7/UNEDIBLe7/2R4G7/7I7/7E7 ABCEIPS/ 177/178 0"
+ },
+ {
+  "id": "p63-a-06",
+  "bag": 40,
+  "category": "same",
+  "astra": {
+   "play": "2I WAXERS",
+   "score": 47,
+   "leave": "G"
+  },
+  "hasty": {
+   "play": "2I WAXERS",
+   "score": 47,
+   "leave": "G"
+  },
+  "cgp": "ZEA2BICEP5/1ARRAY9/4V10/3KI10/3OD10/3T11/2JO1QI8/1COWFISH7/2L12/2T12/2I4V7/UNEDIBLe7/2R4G7/7I7/7E7 AEGRSWX/ 217/218 0"
+ },
+ {
+  "id": "p63-a-07",
+  "bag": 27,
+  "category": "fewer points",
+  "astra": {
+   "play": "L1 PENE",
+   "score": 24,
+   "leave": "FGNT"
+  },
+  "hasty": {
+   "play": "L1 FETE",
+   "score": 28,
+   "leave": "GNNP"
+  },
+  "cgp": "ZEA2BICEP5/1ARRAY2WAXERS1/4V7A2/3KI7T2/3OD7T2/3T8L2/2JO1QI5I2/1COWFISH4N2/2L9E2/2T12/2I4V7/UNEDIBLe7/2R4G7/7I7/7E7 EFGNNPT/ 264/288 0",
+  "addmoves": "L1 PENE, L1 FETE",
+  "four": [
+   33.68,
+   32.83
+  ]
+ },
+ {
+  "id": "p63-a-08",
+  "bag": 17,
+  "category": "same",
+  "astra": {
+   "play": "O13 FAG",
+   "score": 37,
+   "leave": "ENTT"
+  },
+  "hasty": {
+   "play": "O13 FAG",
+   "score": 37,
+   "leave": "ENTT"
+  },
+  "cgp": "ZEA2BICEP1P3/1ARRAY2WAXERS1/4V6NA2/3KI6ET2/3OD7T2/3T8L2/2JO1QI5I2/1COWFISH4N2/2L9EM1/2T10O1/2I4V5I1/UNEDIBLe5N1/2R4G5E1/7I5A1/7E5U1 AEFGNTT/ 288/364 0"
+ },
+ {
+  "id": "p63-a-09",
+  "bag": 9,
+  "category": "same",
+  "astra": {
+   "play": "M11 GAT",
+   "score": 25,
+   "leave": "DENT"
+  },
+  "hasty": {
+   "play": "M11 GAT",
+   "score": 25,
+   "leave": "DENT"
+  },
+  "cgp": "ZEA2BICEP1P3/1ARRAY2WAXERS1/4V6NA2/3KI6ET2/3OD7T2/3T8L1L/2JO1QI5I1O/1COWFISH4N1U/2L9EMS/2T10OE/2I4V5I1/UNEDIBLe5N1/2R4G5EF/7I5AA/7E5UG ADEGNTT/ 325/386 0"
+ },
+ {
+  "id": "p63-a-10",
+  "bag": 2,
+  "category": "same",
+  "astra": {
+   "play": "3A DRY",
+   "score": 29,
+   "leave": "ENRT"
+  },
+  "hasty": {
+   "play": "3A DRY",
+   "score": 29,
+   "leave": "ENRT"
+  },
+  "cgp": "ZEA2BICEP1P3/1ARRAY2WAXERS1/4VENUE2NA2/3KI6ET2/3OD7T2/3T8L1L/2JO1QI5I1O/1COWFISH4N1U/2L9EMS/2T10OE/2I4V4GI1/UNEDIBLe4AN1/2R4G4TEF/7I5AA/7E5UG DENRRTY/ 350/411 0"
+ },
+ {
+  "id": "p63-b-01",
+  "bag": 79,
+  "category": "same",
+  "astra": {
+   "play": "C7 JOLTIER",
+   "score": 46,
+   "leave": "?"
+  },
+  "hasty": {
+   "play": "C7 JOLTIER",
+   "score": 46,
+   "leave": "?"
+  },
+  "cgp": "15/15/15/15/15/15/15/1COWFISH7/15/15/15/15/15/15/15 ?EIJLRT/ 0/94 0"
+ },
+ {
+  "id": "p63-b-02",
+  "bag": 71,
+  "category": "same",
+  "astra": {
+   "play": "12A UNEDIBLe",
+   "score": 72,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "12A UNEDIBLe",
+   "score": 72,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/2J2QI8/1COWFISH7/2L12/2T12/2I12/2E12/2R12/15/15 ?BDILNU/ 46/120 0"
+ },
+ {
+  "id": "p63-b-03",
+  "bag": 60,
+  "category": "more points",
+  "astra": {
+   "play": "E2 ZAIDA",
+   "score": 44,
+   "leave": "NV"
+  },
+  "hasty": {
+   "play": "E2 AVID",
+   "score": 28,
+   "leave": "ANZ"
+  },
+  "cgp": "15/15/15/3K11/3O11/3T11/2JO1QI8/1COWFISH7/2L12/2T12/2I12/UNEDIBLe7/2R12/15/15 AADINVZ/ 118/153 0",
+  "addmoves": "E2 ZAIDA, E2 AVID",
+  "four": [
+   38.95,
+   39.54
+  ]
+ },
+ {
+  "id": "p63-b-04",
+  "bag": 51,
+  "category": "same",
+  "astra": {
+   "play": "1F NERVY",
+   "score": 35,
+   "leave": "AR"
+  },
+  "hasty": {
+   "play": "1F NERVY",
+   "score": 35,
+   "leave": "AR"
+  },
+  "cgp": "15/1AVIZE9/4A10/3KI10/3OD10/3TA10/2JO1QI8/1COWFISH7/2L12/2T12/2I12/UNEDIBLe7/2R12/15/15 AENRRVY/ 162/191 0"
+ },
+ {
+  "id": "p63-b-05",
+  "bag": 42,
+  "category": "same",
+  "astra": {
+   "play": "13G ARIETTA",
+   "score": 72,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "13G ARIETTA",
+   "score": 72,
+   "leave": ""
+  },
+  "cgp": "5NERVY5/1AVIZE9/4A10/3KI10/3OD10/3TA10/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R12/I14/C14 AAEIRTT/ 197/224 0"
+ },
+ {
+  "id": "p63-b-06",
+  "bag": 31,
+  "category": "same",
+  "astra": {
+   "play": "2J AULOI",
+   "score": 21,
+   "leave": "EN"
+  },
+  "hasty": {
+   "play": "2J AULOI",
+   "score": 21,
+   "leave": "EN"
+  },
+  "cgp": "5NERVY5/1AVIZE9/4A10/3KI10/3OD10/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I14/C14 AEILNOU/ 269/256 0"
+ },
+ {
+  "id": "p63-b-07",
+  "bag": 21,
+  "category": "same",
+  "astra": {
+   "play": "15F EMULE",
+   "score": 27,
+   "leave": "EN"
+  },
+  "hasty": {
+   "play": "15F EMULE",
+   "score": 27,
+   "leave": "EN"
+  },
+  "cgp": "5NERVY5/1AVIZE3AULOI1/4A10/3KI10/3OD10/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I8WEEST1/C14 EEELMNU/ 290/307 0"
+ },
+ {
+  "id": "p63-b-08",
+  "bag": 12,
+  "category": "more points",
+  "astra": {
+   "play": "3K NOON",
+   "score": 18,
+   "leave": "ESS"
+  },
+  "hasty": {
+   "play": "B12 NON",
+   "score": 15,
+   "leave": "ENOSS"
+  },
+  "cgp": "5NERVY5/1AVIZE3AULOI1/4A10/3KI10/3OD3FANG3/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I8WEEST1/C4EMULE5 ENNOOSS/ 317/337 0",
+  "addmoves": "3K NOON, B12 NON",
+  "four": [
+   36.76,
+   33.27
+  ],
+  "six": [
+   38.62,
+   31.13
+  ]
+ },
+ {
+  "id": "p63-b-09",
+  "bag": 4,
+  "category": "same",
+  "astra": {
+   "play": "B11 ONUS",
+   "score": 22,
+   "leave": "AEES"
+  },
+  "hasty": {
+   "play": "B11 ONUS",
+   "score": 22,
+   "leave": "AEES"
+  },
+  "cgp": "5NERVY5/1AVIZE3AULOI1/4A5NOON1/3KI10/3OD3FANG3/3TA1GREX5/2JO1QI8/1COWFISH7/2L12/2T12/P1I12/UNEDIBLe7/B1R3ARIETTA2/I8WEEST1/C4EMULE1APED AEEOSSU/ 335/372 0"
+ },
+ {
+  "id": "p68-a-01",
+  "bag": 86,
+  "category": "placement",
+  "astra": {
+   "play": "H7 VILD",
+   "score": 16,
+   "leave": "BCT"
+  },
+  "hasty": {
+   "play": "8E VILD",
+   "score": 16,
+   "leave": "BCT"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 BCDILTV/ 0/0 0",
+  "addmoves": "H7 VILD, 8E VILD",
+  "four": [
+   45.44,
+   45.28
+  ]
+ },
+ {
+  "id": "p68-a-02",
+  "bag": 77,
+  "category": "same",
+  "astra": {
+   "play": "10F BOD",
+   "score": 24,
+   "leave": "ACORT"
+  },
+  "hasty": {
+   "play": "10F BOD",
+   "score": 24,
+   "leave": "ACORT"
+  },
+  "cgp": "15/15/15/15/15/15/7V7/7I7/7L7/7D7/4GONEF6/15/15/15/15 ABCOORT/ 16/27 0"
+ },
+ {
+  "id": "p68-a-03",
+  "bag": 73,
+  "category": "more points",
+  "astra": {
+   "play": "13C CAPUT",
+   "score": 31,
+   "leave": "OR"
+  },
+  "hasty": {
+   "play": "13B COUP",
+   "score": 27,
+   "leave": "ART"
+  },
+  "cgp": "15/15/15/15/15/15/7V7/7I7/7L7/5BOD7/4GONEF6/3YU10/15/15/15 ACOPRTU/ 40/40 0",
+  "addmoves": "13C CAPUT, 13B COUP",
+  "four": [
+   56.11,
+   54.0
+  ],
+  "six": [
+   56.03,
+   54.67
+  ]
+ },
+ {
+  "id": "p68-a-04",
+  "bag": 61,
+  "category": "same",
+  "astra": {
+   "play": "8J DOWNER",
+   "score": 42,
+   "leave": "NT"
+  },
+  "hasty": {
+   "play": "8J DOWNER",
+   "score": 42,
+   "leave": "NT"
+  },
+  "cgp": "15/15/15/15/9C5/9H5/7V1E5/7I1D5/7L1E5/5BOD1R5/4GONEFS5/3YU10/2CAPUT8/15/15 ENNORTW/ 71/123 0"
+ },
+ {
+  "id": "p68-a-05",
+  "bag": 49,
+  "category": "equal score",
+  "astra": {
+   "play": "6B PLATY",
+   "score": 37,
+   "leave": "NS"
+  },
+  "hasty": {
+   "play": "4L PALY",
+   "score": 37,
+   "leave": "NST"
+  },
+  "cgp": "15/15/15/15/5AnTICKED2/9H5/7V1E5/7I1DOWNER/7L1E5/5BOD1R5/4GONEFS5/3YU10/2CAPUT8/15/15 ALNPSTY/ 113/201 0",
+  "addmoves": "6B PLATY, 4L PALY",
+  "four": [
+   20.68,
+   20.52
+  ]
+ },
+ {
+  "id": "p68-a-06",
+  "bag": 37,
+  "category": "same",
+  "astra": {
+   "play": "14E STANINE",
+   "score": 74,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "14E STANINE",
+   "score": 74,
+   "leave": ""
+  },
+  "cgp": "15/15/3S11/3I11/3M1AnTICKED2/1PLATY3H5/3R3V1E5/3R3I1DOWNER/3e3L1E5/3S1BOD1R5/4GONEFS5/3YU10/2CAPUT8/15/15 AEINNST/ 150/271 0"
+ },
+ {
+  "id": "p68-a-07",
+  "bag": 24,
+  "category": "more points",
+  "astra": {
+   "play": "L8 WIVING",
+   "score": 26,
+   "leave": "ER"
+  },
+  "hasty": {
+   "play": "M3 VID",
+   "score": 14,
+   "leave": "EGINR"
+  },
+  "cgp": "15/15/1ROSOLIO7/3I11/3M1AnTICKED2/1PLATY3H5/3R3V1E5/3R3I1DOWNER/3e3L1E5/3S1BOD1R5/4GONEFS5/3YU10/2CAPUT8/4STANINE4/15 EGIINRV/ 224/287 0",
+  "addmoves": "L8 WIVING, M3 VID",
+  "four": [
+   13.32,
+   15.81
+  ],
+  "six": [
+   8.66,
+   12.16
+  ]
+ },
+ {
+  "id": "p68-a-08",
+  "bag": 15,
+  "category": "same",
+  "astra": {
+   "play": "13I QI",
+   "score": 44,
+   "leave": "EGLRX"
+  },
+  "hasty": {
+   "play": "13I QI",
+   "score": 44,
+   "leave": "EGLRX"
+  },
+  "cgp": "15/15/1ROSOLIO7/3I7ZEDA/3M1AnTICKED2/1PLATY3H5/3R3V1E5/3R3I1DOWNER/3e3L1E1I3/3S1BOD1R1V3/4GONEFS1I3/3YU6N3/2CAPUT4G3/4STANINE4/15 EGILQRX/ 250/342 0"
+ },
+ {
+  "id": "p68-a-09",
+  "bag": 6,
+  "category": "same",
+  "astra": {
+   "play": "N6 JEEL",
+   "score": 56,
+   "leave": "GIRX"
+  },
+  "hasty": {
+   "play": "N6 JEEL",
+   "score": 56,
+   "leave": "GIRX"
+  },
+  "cgp": "15/15/1ROSOLIO7/3I7ZEDA/3M1AnTICKED2/1PLATY3H4A/3R3V1E4E/3R3I1DOWNER/3e3L1E1I2O/3S1BOD1R1V2N/4GONEFS1I2A/3YU6N2U/2CAPUT1QI1G2T/4STANINE4/15 EGIJLRX/ 294/401 0"
+ },
+ {
+  "id": "p68-b-01",
+  "bag": 82,
+  "category": "more points",
+  "astra": {
+   "play": "9F FOEHN",
+   "score": 27,
+   "leave": "GR"
+  },
+  "hasty": {
+   "play": "I7 FEH",
+   "score": 26,
+   "leave": "GNOR"
+  },
+  "cgp": "15/15/15/15/15/15/15/4VILD7/15/15/15/15/15/15/15 EFGHNOR/ 0/16 0",
+  "addmoves": "9F FOEHN, I7 FEH",
+  "four": [
+   45.57,
+   47.16
+  ]
+ },
+ {
+  "id": "p68-b-02",
+  "bag": 74,
+  "category": "more points",
+  "astra": {
+   "play": "11H EYRE",
+   "score": 33,
+   "leave": "GSU"
+  },
+  "hasty": {
+   "play": "11G GEY",
+   "score": 23,
+   "leave": "ERSU"
+  },
+  "cgp": "15/15/15/15/15/15/15/4VILD7/5FOEHN5/7BOO5/15/15/15/15/15 EEGRSUY/ 27/38 0",
+  "addmoves": "11H EYRE, 11G GEY",
+  "four": [
+   54.54,
+   54.75
+  ]
+ },
+ {
+  "id": "p68-b-03",
+  "bag": 67,
+  "category": "same",
+  "astra": {
+   "play": "K5 DUCTS",
+   "score": 28,
+   "leave": "DG"
+  },
+  "hasty": {
+   "play": "K5 DUCTS",
+   "score": 28,
+   "leave": "DG"
+  },
+  "cgp": "15/15/15/15/15/15/15/4VILD7/5FOEHN5/7BOO5/7EYRE4/10TUP2/15/15/15 CDDGSTU/ 60/50 0"
+ },
+ {
+  "id": "p68-b-04",
+  "bag": 58,
+  "category": "same",
+  "astra": {
+   "play": "O7 DAKErING",
+   "score": 92,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "O7 DAKErING",
+   "score": 92,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/10D4/10U4/10C4/4VILD2T4/5FOEHNS4/7BOO5/7EYRE4/10TUP2/11RAWN/15/15 ?ADEGIK/ 88/74 0"
+ },
+ {
+  "id": "p68-b-05",
+  "bag": 48,
+  "category": "fewer points",
+  "astra": {
+   "play": "12D SMIRS",
+   "score": 25,
+   "leave": "?R"
+  },
+  "hasty": {
+   "play": "12C SMIRRS",
+   "score": 27,
+   "leave": "?"
+  },
+  "cgp": "15/15/15/9C5/9AD4/9YU4/10C3D/4VILD2T3A/5FOEHNS3K/7BOO4E/7EYRE3r/10TUP1I/11RAWN/14G/15 ?IMRRSS/ 180/106 0",
+  "addmoves": "12D SMIRS, 12C SMIRRS",
+  "four": [
+   93.51,
+   93.64
+  ]
+ },
+ {
+  "id": "p68-b-06",
+  "bag": 36,
+  "category": "same",
+  "astra": {
+   "play": "15H ROO",
+   "score": 21,
+   "leave": "?IOU"
+  },
+  "hasty": {
+   "play": "15H ROO",
+   "score": 21,
+   "leave": "?IOU"
+  },
+  "cgp": "15/15/15/9C5/9AD4/9YU4/10C3D/4VILD2T3A/5FOEHNS3K/7BOO4E/7EYRE3r/3SMIRS2TUP1I/11RAWN/6LEPTINS1G/15 ?IOOORU/ 205/175 0"
+ },
+ {
+  "id": "p68-b-07",
+  "bag": 26,
+  "category": "equal score",
+  "astra": {
+   "play": "O1 UDO",
+   "score": 23,
+   "leave": "?ILR"
+  },
+  "hasty": {
+   "play": "11C LOUD",
+   "score": 23,
+   "leave": "?IR"
+  },
+  "cgp": "13N1/13A1/13I1/9C3V1/9AD2E1/9YU2T1/10C2ED/4VILD2T3A/5FOEHNS3K/7BOO4E/7EYRE3r/3SMIRS2TUP1I/11RAWN/6LEPTINS1G/7ROO5 ?DILORU/ 226/252 0",
+  "addmoves": "O1 UDO, 11C LOUD",
+  "four": [
+   49.56,
+   52.22
+  ],
+  "six": [
+   49.83,
+   50.07
+  ]
+ },
+ {
+  "id": "p68-b-08",
+  "bag": 21,
+  "category": "placement",
+  "astra": {
+   "play": "4E ALTRICEs",
+   "score": 79,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "4D TAILRaCE",
+   "score": 79,
+   "leave": ""
+  },
+  "cgp": "13NU/13AD/13IO/9C3V1/9AD2E1/9YU2T1/10C1XED/4VILD2T1I1A/5FOEHNS3K/7BOO4E/7EYRE3r/3SMIRS2TUP1I/11RAWN/6LEPTINS1G/7ROO5 ?AEILRT/ 249/288 0",
+  "addmoves": "4E ALTRICEs, 4D TAILRaCE",
+  "four": [
+   65.94,
+   65.41
+  ],
+  "six": [
+   64.08,
+   63.84
+  ]
+ },
+ {
+  "id": "p68-b-09",
+  "bag": 13,
+  "category": "same",
+  "astra": {
+   "play": "N10 ZA",
+   "score": 63,
+   "leave": "AEENO"
+  },
+  "hasty": {
+   "play": "N10 ZA",
+   "score": 63,
+   "leave": "AEENO"
+  },
+  "cgp": "13NU/13AD/8Q4IO/4ALTRICEs1V1/9AD2E1/9YU2T1/10C1XED/4VILD2T1I1A/5FOEHNS3K/7BOO4E/7EYRE3r/3SMIRS2TUP1I/11RAWN/6LEPTINS1G/7ROO5 AAEENOZ/ 328/309 0"
+ },
+ {
+  "id": "p68-b-10",
+  "bag": 8,
+  "category": "more points",
+  "astra": {
+   "play": "11B ANOA",
+   "score": 18,
+   "leave": "EEO"
+  },
+  "hasty": {
+   "play": "13C EOAN",
+   "score": 16,
+   "leave": "AEO"
+  },
+  "cgp": "13NU/13AD/8Q4IO/4ALTRICEs1V1/2LIG4AD2E1/9YU2T1/10C1XED/4VILD2T1I1A/5FOEHNS3K/7BOO3ZE/7EYRE2Ar/3SMIRS2TUP1I/11RAWN/6LEPTINS1G/7ROO5 AAEENOO/ 391/323 0",
+  "addmoves": "11B ANOA, 13C EOAN",
+  "four": [
+   97.79,
+   98.48
+  ]
+ },
+ {
+  "id": "p69-a-01",
+  "bag": 86,
+  "category": "same",
+  "astra": {
+   "play": "8H GLAMP",
+   "score": 26,
+   "leave": "AR"
+  },
+  "hasty": {
+   "play": "8H GLAMP",
+   "score": 26,
+   "leave": "AR"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 AAGLMPR/ 0/0 0"
+ },
+ {
+  "id": "p69-a-02",
+  "bag": 78,
+  "category": "same",
+  "astra": {
+   "play": "10E ROASTER",
+   "score": 77,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "10E ROASTER",
+   "score": 77,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/8IWI4/15/15/15/15/15/15 AEORRST/ 26/19 0"
+ },
+ {
+  "id": "p69-a-03",
+  "bag": 67,
+  "category": "same",
+  "astra": {
+   "play": "H10 SNEEZE",
+   "score": 48,
+   "leave": "EF"
+  },
+  "hasty": {
+   "play": "H10 SNEEZE",
+   "score": 48,
+   "leave": "EF"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I10/4T10/4T10/15/15 EEEEFNZ/ 103/33 0"
+ },
+ {
+  "id": "p69-a-04",
+  "bag": 55,
+  "category": "same",
+  "astra": {
+   "play": "12A JURAT",
+   "score": 40,
+   "leave": "EEF"
+  },
+  "hasty": {
+   "play": "12A JURAT",
+   "score": 40,
+   "leave": "EEF"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/4T2E7/4T2E7/7Z7/PUNITIVE7 AEEFJRU/ 151/125 0"
+ },
+ {
+  "id": "p69-a-05",
+  "bag": 48,
+  "category": "same",
+  "astra": {
+   "play": "C9 FIERE",
+   "score": 24,
+   "leave": "AEO"
+  },
+  "hasty": {
+   "play": "C9 FIERE",
+   "score": 24,
+   "leave": "AEO"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/JURAT2EE6/4T2EX6/7ZO6/PUNITIVE7 AEEEFIO/ 191/173 0"
+ },
+ {
+  "id": "p69-a-06",
+  "bag": 42,
+  "category": "same",
+  "astra": {
+   "play": "B8 OOH",
+   "score": 32,
+   "leave": "AELM"
+  },
+  "hasty": {
+   "play": "B8 OOH",
+   "score": 32,
+   "leave": "AELM"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/2F1B3IWI4/2I1ROASTER4/2E1I2N7/JURAT1FEE6/2E1T1YEX6/7ZO6/PUNITIVE7 AEHLMOO/ 215/208 0"
+ },
+ {
+  "id": "p69-a-07",
+  "bag": 34,
+  "category": "fewer points",
+  "astra": {
+   "play": "11J DOMAL",
+   "score": 36,
+   "leave": "EI"
+  },
+  "hasty": {
+   "play": "14H ZOOIDAL",
+   "score": 38,
+   "leave": "EM"
+  },
+  "cgp": "15/15/15/R14/E14/B14/U14/YO5GLAMP3/1OF1B3IWI4/1HI1ROASTER4/2E1I2N7/JURAT1FEE6/2E1T1YEX6/7ZO6/PUNITIVE7 ADEILMO/ 247/256 0",
+  "addmoves": "11J DOMAL, 14H ZOOIDAL",
+  "four": [
+   56.31,
+   54.9
+  ]
+ },
+ {
+  "id": "p69-a-08",
+  "bag": 25,
+  "category": "same",
+  "astra": {
+   "play": "H1 HIRELING",
+   "score": 89,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "H1 HIRELING",
+   "score": 89,
+   "leave": ""
+  },
+  "cgp": "15/15/15/R14/E14/B14/U14/YO5GLAMP3/1OF1B3IWI4/1HI1ROASTER2C1/2E1I2N1DOMAL1/JURAT1FEE4A1/2E1T1YEX4N1/7ZO4G1/PUNITIVE7 EHIILNR/ 283/284 0"
+ },
+ {
+  "id": "p69-a-09",
+  "bag": 11,
+  "category": "same",
+  "astra": {
+   "play": "F14 QI",
+   "score": 31,
+   "leave": "CDDERT"
+  },
+  "hasty": {
+   "play": "F14 QI",
+   "score": 31,
+   "leave": "CDDERT"
+  },
+  "cgp": "7H7/7I7/7R7/R6E7/E3WEDLOcKS3/B6I7/U6N7/YO5GLAMP3/1OF1B3IWI4/1HI1ROASTER2C1/2E1I2N1DOMAL1/JURAT1FEE4A1/2E1T1YEX4N1/7ZO4G1/PUNITIVE7 CDDEQRT/ 372/394 0"
+ },
+ {
+  "id": "p69-a-10",
+  "bag": 3,
+  "category": "same",
+  "astra": {
+   "play": "O12 DEID",
+   "score": 34,
+   "leave": "CRT"
+  },
+  "hasty": {
+   "play": "O12 DEID",
+   "score": 34,
+   "leave": "CRT"
+  },
+  "cgp": "7H7/7I7/1NoNGLARE6/R6E7/E3WEDLOcKS3/B6I7/U6N7/YO5GLAMP3/1OF1B3IWI4/1HI1ROASTER2C1/2E1I2N1DOMAL1/JURAT1FEE4A1/2E1T1YEX4N1/5Q1ZO4G1/PUNITIVE7 CDDEIRT/ 403/464 0"
+ },
+ {
+  "id": "p69-b-01",
+  "bag": 81,
+  "category": "same",
+  "astra": {
+   "play": "9I IWI",
+   "score": 19,
+   "leave": "INPT"
+  },
+  "hasty": {
+   "play": "9I IWI",
+   "score": 19,
+   "leave": "INPT"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/15/15/15/15/15/15/15 IIINPTW/ 0/26 0"
+ },
+ {
+  "id": "p69-b-02",
+  "bag": 71,
+  "category": "same",
+  "astra": {
+   "play": "E9 BRITT",
+   "score": 14,
+   "leave": "INP"
+  },
+  "hasty": {
+   "play": "E9 BRITT",
+   "score": 14,
+   "leave": "INP"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/8IWI4/4ROASTER4/15/15/15/15/15 BIINPTT/ 19/103 0"
+ },
+ {
+  "id": "p69-b-03",
+  "bag": 62,
+  "category": "same",
+  "astra": {
+   "play": "15A PUNITIVE",
+   "score": 92,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "15A PUNITIVE",
+   "score": 92,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/4T2E7/4T2E7/7Z7/7E7 IINPTUV/ 33/151 0"
+ },
+ {
+  "id": "p69-b-04",
+  "bag": 51,
+  "category": "fewer points",
+  "astra": {
+   "play": "14B YEX",
+   "score": 47,
+   "leave": "BFNO"
+  },
+  "hasty": {
+   "play": "I12 EXO",
+   "score": 48,
+   "leave": "BFNY"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/JURAT2E7/4T2E7/7Z7/PUNITIVE7 BEFNOXY/ 125/191 0",
+  "addmoves": "14B YEX, I12 EXO",
+  "four": [
+   24.15,
+   25.64
+  ]
+ },
+ {
+  "id": "p69-b-05",
+  "bag": 44,
+  "category": "same",
+  "astra": {
+   "play": "15L FUBS",
+   "score": 48,
+   "leave": "ENO"
+  },
+  "hasty": {
+   "play": "15L FUBS",
+   "score": 48,
+   "leave": "ENO"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/JURAT2E7/4T2E7/1YEX3ZOEAE3/PUNITIVE7 BEFNOSU/ 172/207 0"
+ },
+ {
+  "id": "p69-b-06",
+  "bag": 36,
+  "category": "more points",
+  "astra": {
+   "play": "11J DOY",
+   "score": 34,
+   "leave": "AENR"
+  },
+  "hasty": {
+   "play": "11K YO",
+   "score": 28,
+   "leave": "ADENR"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N7/JURAT2E7/4T1FEHME4/1YEX3ZOEAE3/PUNITIVE3FUBS ADENORY/ 220/243 0",
+  "addmoves": "11J DOY, 11K YO",
+  "four": [
+   48.2,
+   44.97
+  ],
+  "six": [
+   47.54,
+   45.54
+  ]
+ },
+ {
+  "id": "p69-b-07",
+  "bag": 29,
+  "category": "same",
+  "astra": {
+   "play": "O6 CONGAED",
+   "score": 33,
+   "leave": "R"
+  },
+  "hasty": {
+   "play": "O6 CONGAED",
+   "score": 33,
+   "leave": "R"
+  },
+  "cgp": "15/15/15/15/15/15/15/7GLAMP3/4B3IWI4/4ROASTER4/4I2N1DOY3/JURAT2E3OLID/4T1FEHME4/1YEX3ZOEAE3/PUNITIVE3FUBS ACEGNOR/ 254/267 0"
+ },
+ {
+  "id": "p69-b-08",
+  "bag": 21,
+  "category": "more points",
+  "astra": {
+   "play": "C7 KEWLER",
+   "score": 22,
+   "leave": "?R"
+  },
+  "hasty": {
+   "play": "12G EEW",
+   "score": 20,
+   "leave": "?EKLR"
+  },
+  "cgp": "15/15/15/15/15/14C/14O/7GLAMP2N/4B3IWI3G/4ROASTER2HA/4I2N1DOY1OE/JURAT2E3OLID/4T1FEHME4/1YEX3ZOEAE3/PUNITIVE3FUBS ?EEKLRW/ 287/296 0",
+  "addmoves": "C7 KEWLER, 12G EEW",
+  "four": [
+   60.17,
+   61.4
+  ]
+ },
+ {
+  "id": "p69-b-09",
+  "bag": 10,
+  "category": "placement",
+  "astra": {
+   "play": "H1 wRANGiNG",
+   "score": 77,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "H1 GNARliNG",
+   "score": 77,
+   "leave": ""
+  },
+  "cgp": "15/15/3N11/3I11/3R11/3L10C/2KI10O/2EE3GLAMP2N/2W1B3IWI3G/2L1ROASTER2HA/2E1I2N1DOY1OE/JURAT2E3OLID/4T1FEHME4/1YEX3ZOEAE3/PUNITIVE3FUBS ??AGNNR/ 309/319 0",
+  "addmoves": "H1 wRANGiNG, H1 GNARliNG",
+  "four": [
+   81.95,
+   82.68
+  ]
+ },
+ {
+  "id": "p71-a-01",
+  "bag": 86,
+  "category": "more points",
+  "astra": {
+   "play": "8D FIVES",
+   "score": 30,
+   "leave": "BO"
+  },
+  "hasty": {
+   "play": "8E FIVE",
+   "score": 20,
+   "leave": "BOS"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 BEFIOSV/ 0/0 0",
+  "addmoves": "8D FIVES, 8E FIVE",
+  "four": [
+   51.69,
+   53.5
+  ]
+ },
+ {
+  "id": "p71-a-02",
+  "bag": 76,
+  "category": "equal score",
+  "astra": {
+   "play": "7G ZOBO",
+   "score": 51,
+   "leave": "EOY"
+  },
+  "hasty": {
+   "play": "7G ZOOEY",
+   "score": 51,
+   "leave": "BO"
+  },
+  "cgp": "15/15/15/15/15/15/15/3FIVES7/AVIAN10/15/15/15/15/15/15 BEOOOYZ/ 30/16 0",
+  "addmoves": "7G ZOBO, 7G ZOOEY",
+  "four": [
+   63.39,
+   63.8
+  ]
+ },
+ {
+  "id": "p71-a-03",
+  "bag": 65,
+  "category": "same",
+  "astra": {
+   "play": "A8 YALE",
+   "score": 40,
+   "leave": "DEOS"
+  },
+  "hasty": {
+   "play": "A8 YALE",
+   "score": 40,
+   "leave": "DEOS"
+  },
+  "cgp": "15/15/15/15/15/15/1l4ZOBO5/1A1FIVES7/AVIAN10/1A13/1N13/1D13/1I13/1N13/15 DEELOSY/ 81/92 0"
+ },
+ {
+  "id": "p71-a-04",
+  "bag": 59,
+  "category": "placement",
+  "astra": {
+   "play": "K3 IODISES",
+   "score": 82,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "K1 IODISES",
+   "score": 82,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/1l4ZOBO5/YA1FIVES7/AVIAN10/LA13/EN13/1D13/CINQ11/1N13/15 DEIIOSS/ 121/122 0",
+  "addmoves": "K3 IODISES, K1 IODISES",
+  "four": [
+   75.83,
+   74.37
+  ],
+  "six": [
+   76.09,
+   73.86
+  ]
+ },
+ {
+  "id": "p71-a-05",
+  "bag": 48,
+  "category": "more points",
+  "astra": {
+   "play": "6I AYIN",
+   "score": 32,
+   "leave": "ERTU"
+  },
+  "hasty": {
+   "play": "4K OY",
+   "score": 26,
+   "leave": "AENRTU"
+  },
+  "cgp": "15/15/8CLIFT2/10O4/10D4/10I4/1l4ZOBOS4/YA1FIVES2E4/AVIAN5S4/LA13/EN13/1D13/CINQ11/1N13/15 AENRTUY/ 203/148 0",
+  "addmoves": "6I AYIN, 4K OY",
+  "four": [
+   79.55,
+   81.33
+  ]
+ },
+ {
+  "id": "p71-a-06",
+  "bag": 41,
+  "category": "same",
+  "astra": {
+   "play": "D11 TOQUE",
+   "score": 30,
+   "leave": "AER"
+  },
+  "hasty": {
+   "play": "D11 TOQUE",
+   "score": 30,
+   "leave": "AER"
+  },
+  "cgp": "15/15/8CLIFT2/10O4/10D4/8AYIN3/1l4ZOBOS4/YA1FIVES2EMPTS/AVIAN5S4/LA13/EN13/1D13/CINQ11/1N13/15 AEEORTU/ 235/184 0"
+ },
+ {
+  "id": "p71-a-07",
+  "bag": 30,
+  "category": "same",
+  "astra": {
+   "play": "H11 TEUGH",
+   "score": 30,
+   "leave": "AGR"
+  },
+  "hasty": {
+   "play": "H11 TEUGH",
+   "score": 30,
+   "leave": "AGR"
+  },
+  "cgp": "15/15/8CLIFT2/10O4/10D4/8AYIN3/1l4ZOBOS4/YA1FIVES2EMPTS/AVIAN5S4/LA13/EN1TROUTlET4/1D1O11/CINQ11/1N1U11/3E11 AEGGHRU/ 265/262 0"
+ },
+ {
+  "id": "p71-a-08",
+  "bag": 19,
+  "category": "same",
+  "astra": {
+   "play": "O12 JEDI",
+   "score": 60,
+   "leave": "AGMR"
+  },
+  "hasty": {
+   "play": "O12 JEDI",
+   "score": 60,
+   "leave": "AGMR"
+  },
+  "cgp": "15/15/8CLIFT2/10O4/10D4/8AYIN3/1l4ZOBOS4/YA1FIVES2EMPTS/AVIAN5S4/LA13/EN1TROUTlET4/1D1O3E7/CINQ3U7/1N1U3GLOWERED/3E3H7 AEGIJMR/ 295/342 0"
+ },
+ {
+  "id": "p71-a-09",
+  "bag": 13,
+  "category": "equal score",
+  "astra": {
+   "play": "13L RARE",
+   "score": 24,
+   "leave": "AEGM"
+  },
+  "hasty": {
+   "play": "L12 GREX",
+   "score": 24,
+   "leave": "AAEMR"
+  },
+  "cgp": "15/15/8CLIFT2/10O4/10D4/8AYIN3/1l4ZOBOS4/YA1FIVES2EMPTS/AVIAN5S4/LA13/EN1TROUTlET4/1D1O3E6J/CINQ3U6E/1N1U3GLOWERED/3E3H1NOX2I AAEGMRR/ 355/384 0",
+  "addmoves": "13L RARE, L12 GREX",
+  "four": [
+   32.66,
+   39.38
+  ],
+  "six": [
+   34.64,
+   40.72
+  ]
+ },
+ {
+  "id": "p71-a-10",
+  "bag": 8,
+  "category": "same",
+  "astra": {
+   "play": "5C GLAUMED",
+   "score": 78,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "5C GLAUMED",
+   "score": 78,
+   "leave": ""
+  },
+  "cgp": "15/15/8CLIFT2/10O4/10D4/8AYIN3/1l4ZOBOS4/YA1FIVES2EMPTS/AVIAN5S4/LA3KO8/EN1TROUTlET4/1D1O3E6J/CINQ3U3RARE/1N1U3GLOWERED/3E3H1NOX2I ADEGLMU/ 379/418 0"
+ },
+ {
+  "id": "p71-b-01",
+  "bag": 82,
+  "category": "same",
+  "astra": {
+   "play": "E8 FAVA",
+   "score": 20,
+   "leave": "AAIN"
+  },
+  "hasty": {
+   "play": "E8 FAVA",
+   "score": 20,
+   "leave": "AAIN"
+  },
+  "cgp": "15/15/15/15/15/15/15/4FIVE7/15/15/15/15/15/15/15 AAAAINV/ 0/20 0"
+ },
+ {
+  "id": "p71-b-02",
+  "bag": 74,
+  "category": "same",
+  "astra": {
+   "play": "A10 DIZAIN",
+   "score": 48,
+   "leave": "AN"
+  },
+  "hasty": {
+   "play": "A10 DIZAIN",
+   "score": 48,
+   "leave": "AN"
+  },
+  "cgp": "15/15/15/15/15/15/15/4FIVE7/4A10/4V10/4A10/ZOBOS10/15/15/15 AADIINN/ 20/83 0"
+ },
+ {
+  "id": "p71-b-03",
+  "bag": 67,
+  "category": "same",
+  "astra": {
+   "play": "F7 QIN",
+   "score": 14,
+   "leave": "?AFNT"
+  },
+  "hasty": {
+   "play": "F7 QIN",
+   "score": 14,
+   "leave": "?AFNT"
+  },
+  "cgp": "15/15/15/15/15/15/15/4FIVE7/4A10/D3V10/I3A10/ZOBOS10/A1YE11/I14/N14 ?AFNNQT/ 68/109 0"
+ },
+ {
+  "id": "p71-b-04",
+  "bag": 58,
+  "category": "same",
+  "astra": {
+   "play": "10H FRANTiC",
+   "score": 78,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "10H FRANTiC",
+   "score": 78,
+   "leave": ""
+  },
+  "cgp": "15/15/8I6/8D6/8O6/8L6/5Q2I6/4FIVES6/4AN2E6/D3V10/I3A10/ZOBOS10/A1YE11/I14/N14 ?ACFNRT/ 82/181 0"
+ },
+ {
+  "id": "p71-b-05",
+  "bag": 44,
+  "category": "same",
+  "astra": {
+   "play": "B3 MULCT",
+   "score": 15,
+   "leave": "NST"
+  },
+  "hasty": {
+   "play": "B3 MULCT",
+   "score": 15,
+   "leave": "NST"
+  },
+  "cgp": "15/15/8I6/1UNSTAYED6/8O6/8L6/5Q2I6/4FIVES6/4AN2E6/D3V2FRANTiC1/I3A10/ZOBOS10/A1YE11/I14/N14 CLMNSTT/ 160/257 0"
+ },
+ {
+  "id": "p71-b-06",
+  "bag": 35,
+  "category": "same",
+  "astra": {
+   "play": "3F PaTIENTS",
+   "score": 78,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "3F PaTIENTS",
+   "score": 78,
+   "leave": ""
+  },
+  "cgp": "15/15/1M6I6/1UNSTAYED6/1L6O6/1C6L6/1T3Q2I6/4FIVES6/4AN2E6/D3V2FRANTiC1/I3A2O7/ZOBOS2R7/A1YE3A7/I6G7/N6E7 ?ENPSTT/ 175/290 0"
+ },
+ {
+  "id": "p71-b-07",
+  "bag": 25,
+  "category": "same",
+  "astra": {
+   "play": "N8 DECOLOUR",
+   "score": 72,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "N8 DECOLOUR",
+   "score": 72,
+   "leave": ""
+  },
+  "cgp": "G14/J14/UM3PaTIENTS2/1UNSTAYED6/1L6O6/1C6L6/1T3Q2I6/4FIVES6/4AN2E6/D3V2FRANTiC1/I3A2O7/ZOBOS2R7/A1YE3A7/I6G7/N6E7 DELOORU/ 253/327 0"
+ },
+ {
+  "id": "p71-b-08",
+  "bag": 12,
+  "category": "more points",
+  "astra": {
+   "play": "15J REWORK",
+   "score": 51,
+   "leave": "NT"
+  },
+  "hasty": {
+   "play": "15L WORK",
+   "score": 45,
+   "leave": "ENRT"
+  },
+  "cgp": "G14/J14/UM3PaTIENTS2/1UNSTAYED5H/1L6O5A/1C6L5R/1T3Q2I5E/4FIVES4DE/4AN2E4EM/D3V2FRANTiC1/I3A2O5O1/ZOBOS2R5L1/A1YE3A5O1/I6G5U1/N6E5R1 EKNORTW/ 325/385 0",
+  "addmoves": "15J REWORK, 15L WORK",
+  "four": [
+   21.43,
+   31.54
+  ],
+  "six": [
+   18.4,
+   30.55
+  ]
+ },
+ {
+  "id": "p71-b-09",
+  "bag": 4,
+  "category": "same",
+  "astra": {
+   "play": "1K WOXEN",
+   "score": 58,
+   "leave": "AT"
+  },
+  "hasty": {
+   "play": "1K WOXEN",
+   "score": 58,
+   "leave": "AT"
+  },
+  "cgp": "G14/J8PIU3/UM3PaTIENTS2/1UNSTAYED5H/1L6O5A/1C6L5R/1T3Q2I5E/4FIVES4DE/4AN2E4EM/D3V2FRANTiC1/I3A2O5O1/ZOBOS2R5L1/A1YE3A5O1/I6G5U1/N6E1REWORK AENOTWX/ 376/410 0"
+ },
+ {
+  "id": "p72-a-01",
+  "bag": 86,
+  "category": "more points",
+  "astra": {
+   "play": "H4 VELLS",
+   "score": 24,
+   "leave": "OP"
+  },
+  "hasty": {
+   "play": "8G VOL",
+   "score": 12,
+   "leave": "ELPS"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 ELLOPSV/ 0/0 0",
+  "addmoves": "H4 VELLS, 8G VOL",
+  "four": [
+   51.76,
+   54.55
+  ],
+  "six": [
+   51.37,
+   55.12
+  ]
+ },
+ {
+  "id": "p72-a-02",
+  "bag": 76,
+  "category": "same",
+  "astra": {
+   "play": "7G PLODDiNG",
+   "score": 67,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "7G PLODDiNG",
+   "score": 67,
+   "leave": ""
+  },
+  "cgp": "15/15/15/7V7/3HAFFET6/7L7/7L7/7S7/15/15/15/15/15/15/15 ?DDGNOP/ 24/30 0"
+ },
+ {
+  "id": "p72-a-03",
+  "bag": 64,
+  "category": "same",
+  "astra": {
+   "play": "K5 PUDENDA",
+   "score": 44,
+   "leave": "B"
+  },
+  "hasty": {
+   "play": "K5 PUDENDA",
+   "score": 44,
+   "leave": "B"
+  },
+  "cgp": "15/15/15/7V6W/3HAFFET5H/7L6I/6PLODDiNGS/7S6K/15/15/15/15/15/15/15 ABDENPU/ 91/100 0"
+ },
+ {
+  "id": "p72-a-04",
+  "bag": 51,
+  "category": "same",
+  "astra": {
+   "play": "O1 EGGWHISK",
+   "score": 60,
+   "leave": "BIRT"
+  },
+  "hasty": {
+   "play": "O1 EGGWHISK",
+   "score": 60,
+   "leave": "BIRT"
+  },
+  "cgp": "15/15/15/7V6W/3HAFFET1P3H/7L2U3I/6PLODDiNGS/AIrTIMES2E3K/10N4/10D4/10A4/15/15/15/15 BEGGIRT/ 135/184 0"
+ },
+ {
+  "id": "p72-a-05",
+  "bag": 43,
+  "category": "same",
+  "astra": {
+   "play": "A1 BRAW",
+   "score": 27,
+   "leave": "EIRT"
+  },
+  "hasty": {
+   "play": "A1 BRAW",
+   "score": 27,
+   "leave": "EIRT"
+  },
+  "cgp": "14E/14G/14G/WOVEN2V6W/3HAFFET1P3H/7L2U3I/6PLODDiNGS/AIrTIMES2E3K/10N4/10D4/10A4/15/15/15/15 ABEIRRT/ 195/226 0"
+ },
+ {
+  "id": "p72-a-06",
+  "bag": 36,
+  "category": "same",
+  "astra": {
+   "play": "M1 INERRANT",
+   "score": 66,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "M1 INERRANT",
+   "score": 66,
+   "leave": ""
+  },
+  "cgp": "B13E/R13G/A13G/WOVEN2V6W/3HAFFET1P3H/7L2U3I/6PLODDiNGS/AIrTIMES2E3K/10N4/9ODIUM1/10A4/15/15/15/15 AEINRRT/ 222/242 0"
+ },
+ {
+  "id": "p72-a-07",
+  "bag": 25,
+  "category": "fewer points",
+  "astra": {
+   "play": "2A RESEAU",
+   "score": 16,
+   "leave": "EI"
+  },
+  "hasty": {
+   "play": "L4 AE",
+   "score": 23,
+   "leave": "EEISU"
+  },
+  "cgp": "B11IDE/R11NEG/A11ERG/WOVEN2V4ROW/3HAFFET1P1R1H/7L2U1A1I/6PLODDiNGS/AIrTIMES2E1T1K/10N4/9ODIUM1/10A4/15/15/15/15 AEEEISU/ 288/274 0",
+  "addmoves": "2A RESEAU, L4 AE",
+  "four": [
+   52.5,
+   60.11
+  ],
+  "six": [
+   51.15,
+   60.34
+  ]
+ },
+ {
+  "id": "p72-a-08",
+  "bag": 17,
+  "category": "same",
+  "astra": {
+   "play": "1F YILL",
+   "score": 26,
+   "leave": "EEI"
+  },
+  "hasty": {
+   "play": "1F YILL",
+   "score": 26,
+   "leave": "EEI"
+  },
+  "cgp": "B11IDE/RESEAU6NEG/A11ERG/WOVEN2V4ROW/3HAFFET1P1R1H/7L2U1A1I/6PLODDiNGS/AIrTIMES2E1T1K/8CINQ3/9ODIUM1/10A4/15/15/15/15 EEIILLY/ 304/305 0"
+ },
+ {
+  "id": "p72-a-09",
+  "bag": 11,
+  "category": "more points",
+  "astra": {
+   "play": "D8 TOZIE",
+   "score": 28,
+   "leave": "EEJ"
+  },
+  "hasty": {
+   "play": "7A JOE",
+   "score": 24,
+   "leave": "EEIZ"
+  },
+  "cgp": "B4YILL3IDE/RESEAU6NEG/A11ERG/WOVEN2V4ROW/3HAFFET1P1R1H/7L2U1A1I/6PLODDiNGS/AIrTIMES2E1T1K/5I2CINQ3/5X3ODIUM1/10A4/15/15/15/15 EEEIJOZ/ 330/333 0",
+  "addmoves": "D8 TOZIE, 7A JOE",
+  "four": [
+   59.61,
+   67.78
+  ],
+  "six": [
+   59.92,
+   69.76
+  ]
+ },
+ {
+  "id": "p72-a-10",
+  "bag": 2,
+  "category": "same",
+  "astra": {
+   "play": "C11 BAJU",
+   "score": 28,
+   "leave": "EEOR"
+  },
+  "hasty": {
+   "play": "C11 BAJU",
+   "score": 28,
+   "leave": "EEOR"
+  },
+  "cgp": "B4YILL3IDE/RESEAU6NEG/A11ERG/WOVEN2V4ROW/3HAFFET1P1R1H/7L2U1A1I/6PLODDiNGS/AIrTIMES2E1T1K/3O1I2CINQ3/3Z1X3ODIUM1/2BITTOR2A4/3E11/15/15/15 AEEJORU/ 358/362 0"
+ },
+ {
+  "id": "p72-b-01",
+  "bag": 83,
+  "category": "same",
+  "astra": {
+   "play": "J7 WAFF",
+   "score": 28,
+   "leave": "HMT"
+  },
+  "hasty": {
+   "play": "J7 WAFF",
+   "score": 28,
+   "leave": "HMT"
+  },
+  "cgp": "15/15/15/15/15/15/15/6VOL6/15/15/15/15/15/15/15 AFFHMTW/ 0/12 0"
+ },
+ {
+  "id": "p72-b-02",
+  "bag": 74,
+  "category": "same",
+  "astra": {
+   "play": "O11 SHTIK",
+   "score": 57,
+   "leave": "HM"
+  },
+  "hasty": {
+   "play": "O11 SHTIK",
+   "score": 57,
+   "leave": "HM"
+  },
+  "cgp": "15/15/15/15/15/15/9W5/6VOLA5/9F5/9F5/9SPELD1/15/15/15/15 HHIKMST/ 28/42 0"
+ },
+ {
+  "id": "p72-b-03",
+  "bag": 62,
+  "category": "same",
+  "astra": {
+   "play": "M2 THIAMIn",
+   "score": 86,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "M2 THIAMIn",
+   "score": 86,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/11B3/11E3/9W1D3/6VOLA1u3/9F1N3/9F1G3/9SPELDS/11D2H/14T/14I/14K ?AHIIMT/ 85/116 0"
+ },
+ {
+  "id": "p72-b-04",
+  "bag": 50,
+  "category": "same",
+  "astra": {
+   "play": "2J WROTE",
+   "score": 32,
+   "leave": "EOV"
+  },
+  "hasty": {
+   "play": "2J WROTE",
+   "score": 32,
+   "leave": "EOV"
+  },
+  "cgp": "15/12T2/12H2/12I2/11BAR1/11EMU1/9W1DIP1/6VOLA1unI1/9F1N1A1/9F1G3/9SPELDS/11D2H/14T/14I/14K EEOORVW/ 171/144 0"
+ },
+ {
+  "id": "p72-b-05",
+  "bag": 41,
+  "category": "same",
+  "astra": {
+   "play": "I5 OVOLI",
+   "score": 22,
+   "leave": "ENU"
+  },
+  "hasty": {
+   "play": "I5 OVOLI",
+   "score": 22,
+   "leave": "ENU"
+  },
+  "cgp": "7GREAT3/9WROTE1/12H2/12I2/11BAR1/11EMU1/9W1DIP1/6VOLA1unI1/9F1N1A1/9F1G3/9SPELDS/11D2H/14T/14I/14K EINOOUV/ 203/175 0"
+ },
+ {
+  "id": "p72-b-06",
+  "bag": 35,
+  "category": "more points",
+  "astra": {
+   "play": "N11 DUED",
+   "score": 25,
+   "leave": "EMNR"
+  },
+  "hasty": {
+   "play": "N13 UM",
+   "score": 18,
+   "leave": "DEENR"
+  },
+  "cgp": "7GREAT3/9WROTE1/12H2/12I1U/8O2BARN/8V2EMU1/8OW1DIP1/6VOLA1unI1/8IF1N1A1/9F1G3/9SPELDS/11D2H/14T/14I/14K DEEMNRU/ 225/184 0",
+  "addmoves": "N11 DUED, N13 UM",
+  "four": [
+   77.69,
+   76.99
+  ]
+ },
+ {
+  "id": "p72-b-07",
+  "bag": 31,
+  "category": "same",
+  "astra": {
+   "play": "H4 QI",
+   "score": 23,
+   "leave": "EMNOR"
+  },
+  "hasty": {
+   "play": "H4 QI",
+   "score": 23,
+   "leave": "EMNOR"
+  },
+  "cgp": "7GREAT3/9WROTE1/12HA1/12I1U/8O2BARN/8V2EMU1/8OW1DIP1/6VOLA1unI1/8IF1N1A1/9F1G3/9SPELDS/11D1UH/13ET/13DI/14K EIMNOQR/ 250/191 0"
+ },
+ {
+  "id": "p72-b-08",
+  "bag": 22,
+  "category": "same",
+  "astra": {
+   "play": "F1 TONEARM",
+   "score": 67,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "F1 TONEARM",
+   "score": 67,
+   "leave": ""
+  },
+  "cgp": "7GREAT3/9WROTE1/12HA1/7Q4I1U/7IO2BARN/8V2EMU1/6A1OW1DIP1/6VOLA1unI1/6E1IF1N1A1/6N2F1G3/6G2SPELDS/6E4D1UH/6R6ET/6S6DI/14K AEMNORT/ 273/256 0"
+ },
+ {
+  "id": "p72-b-09",
+  "bag": 9,
+  "category": "same",
+  "astra": {
+   "play": "A3 EXOTIC",
+   "score": 69,
+   "leave": "BC"
+  },
+  "hasty": {
+   "play": "A3 EXOTIC",
+   "score": 69,
+   "leave": "BC"
+  },
+  "cgp": "5T1GREAT3/5O3WROTE1/EYELINE5HA1/5E1Q4I1U/5A1IO2BARN/5R2V2EMU1/5MA1OW1DIP1/6VOLA1unI1/6E1IF1N1A1/6N2F1G3/6G2SPELDS/6E4D1UH/6R6ET/6S6DI/14K BCCIOTX/ 340/278 0"
+ },
+ {
+  "id": "p72-b-10",
+  "bag": 2,
+  "category": "same",
+  "astra": {
+   "play": "2B BY",
+   "score": 33,
+   "leave": "ACNNT"
+  },
+  "hasty": {
+   "play": "2B BY",
+   "score": 33,
+   "leave": "ACNNT"
+  },
+  "cgp": "5T1GREAT3/5O3WROTE1/EYELINE5HA1/X4E1Q4I1U/O3JA1IO2BARN/T3OR2V2EMU1/I4MA1OW1DIP1/C5VOLA1unI1/6E1IF1N1A1/6N2F1G3/6G2SPELDS/6E4D1UH/6R6ET/6S6DI/14K ABCNNTY/ 409/316 0"
+ },
+ {
+  "id": "p73-a-01",
+  "bag": 86,
+  "category": "placement",
+  "astra": {
+   "play": "H8 JOR",
+   "score": 20,
+   "leave": "ILMR"
+  },
+  "hasty": {
+   "play": "8G JOR",
+   "score": 20,
+   "leave": "ILMR"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 IJLMORR/ 0/0 0",
+  "addmoves": "H8 JOR, 8G JOR",
+  "four": [
+   49.39,
+   50.69
+  ]
+ },
+ {
+  "id": "p73-a-02",
+  "bag": 76,
+  "category": "same",
+  "astra": {
+   "play": "O8 GLIMMERS",
+   "score": 98,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "O8 GLIMMERS",
+   "score": 98,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/7JAUNSiNG/7O7/7R7/15/15/15/15/15 EILMMRS/ 20/98 0"
+ },
+ {
+  "id": "p73-a-03",
+  "bag": 62,
+  "category": "more points",
+  "astra": {
+   "play": "N10 PHOT",
+   "score": 38,
+   "leave": "BII"
+  },
+  "hasty": {
+   "play": "L3 PHOBIST",
+   "score": 28,
+   "leave": "I"
+  },
+  "cgp": "15/15/9T5/9U5/9R5/9N5/9D5/7JAUNSiNG/7O1N4L/7R1S4I/14M/14M/14E/14R/14S BHIIOPT/ 118/161 0",
+  "addmoves": "N10 PHOT, L3 PHOBIST",
+  "four": [
+   30.56,
+   31.44
+  ]
+ },
+ {
+  "id": "p73-a-04",
+  "bag": 52,
+  "category": "same",
+  "astra": {
+   "play": "H12 BRIG",
+   "score": 30,
+   "leave": "AEIL"
+  },
+  "hasty": {
+   "play": "H12 BRIG",
+   "score": 30,
+   "leave": "AEIL"
+  },
+  "cgp": "15/15/9T5/9U5/9R5/9N5/9D5/7JAUNSiNG/7O1N4L/7R1S3PI/13HM/13OM/7RHYOLITE/14R/14S ABEGIIL/ 156/197 0"
+ },
+ {
+  "id": "p73-a-05",
+  "bag": 45,
+  "category": "same",
+  "astra": {
+   "play": "7M QI",
+   "score": 43,
+   "leave": "AEEEL"
+  },
+  "hasty": {
+   "play": "7M QI",
+   "score": 43,
+   "leave": "AEEEL"
+  },
+  "cgp": "15/15/9T5/9U5/9R5/9N5/9D5/7JAUNSiNG/6KO1N4L/6OR1S3PI/6B6HM/6OB5OM/7RHYOLITE/7I6R/7G6S AEEEILQ/ 186/229 0"
+ },
+ {
+  "id": "p73-a-06",
+  "bag": 36,
+  "category": "same",
+  "astra": {
+   "play": "F10 FALL",
+   "score": 38,
+   "leave": "EEE"
+  },
+  "hasty": {
+   "play": "F10 FALL",
+   "score": 38,
+   "leave": "EEE"
+  },
+  "cgp": "15/15/9T5/9U5/9R5/3NOTICING4/9D2QI1/7JAUNSiNG/6KO1N4L/6OR1S3PI/6B6HM/6OB5OM/7RHYOLITE/7I6R/7G6S AEEEFLL/ 229/292 0"
+ },
+ {
+  "id": "p73-a-07",
+  "bag": 27,
+  "category": "same",
+  "astra": {
+   "play": "3G FESTErED",
+   "score": 82,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "3G FESTErED",
+   "score": 82,
+   "leave": ""
+  },
+  "cgp": "15/15/9T5/9U5/1COUDE3R5/3NOTICING4/9D2QI1/7JAUNSiNG/6KO1N4L/5FOR1S3PI/5AB6HM/5LOB5OM/5L1RHYOLITE/7I6R/7G6S ?DEEEFS/ 267/318 0"
+ },
+ {
+  "id": "p73-a-08",
+  "bag": 15,
+  "category": "more points",
+  "astra": {
+   "play": "6N WE",
+   "score": 27,
+   "leave": "AIRUV"
+  },
+  "hasty": {
+   "play": "L8 SWIVEL",
+   "score": 24,
+   "leave": "ARU"
+  },
+  "cgp": "15/15/6FESTErED1/3PAWED1U5/1COUDE3R5/3NOTICING4/9D2QI1/7JAUNSiNG/6KO1N4L/5FOR1S3PI/5AB6HM/5LOB5OM/5L1RHYOLITE/7I6R/7G6S AEIRUVW/ 349/374 0",
+  "addmoves": "6N WE, L8 SWIVEL",
+  "four": [
+   26.75,
+   28.33
+  ]
+ },
+ {
+  "id": "p73-a-09",
+  "bag": 9,
+  "category": "same",
+  "astra": {
+   "play": "1H VIVA",
+   "score": 33,
+   "leave": "RUX"
+  },
+  "hasty": {
+   "play": "1H VIVA",
+   "score": 33,
+   "leave": "RUX"
+  },
+  "cgp": "15/10TOEA1/6FESTErED1/3PAWED1U5/1COUDE3R5/3NOTICING2WE/9D2QI1/7JAUNSiNG/6KO1N4L/5FOR1S3PI/5AB6HM/5LOB5OM/5L1RHYOLITE/7I6R/7G6S AIRUVVX/ 376/393 0"
+ },
+ {
+  "id": "p73-b-01",
+  "bag": 83,
+  "category": "placement",
+  "astra": {
+   "play": "J6 UNSNAGs",
+   "score": 72,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "J2 GUANiNS",
+   "score": 72,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/15/15/6JOR6/15/15/15/15/15/15/15 ?AGNNSU/ 0/20 0",
+  "addmoves": "J6 UNSNAGs, J2 GUANiNS",
+  "four": [
+   63.51,
+   62.08
+  ]
+ },
+ {
+  "id": "p73-b-02",
+  "bag": 69,
+  "category": "same",
+  "astra": {
+   "play": "10F DUNNARTS",
+   "score": 63,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "10F DUNNARTS",
+   "score": 63,
+   "leave": ""
+  },
+  "cgp": "15/15/15/15/15/9U5/9N5/6JORS5/9N5/9A5/9G5/2SLIMMERs5/15/15/15 DNNRSTU/ 72/94 0"
+ },
+ {
+  "id": "p73-b-03",
+  "bag": 56,
+  "category": "same",
+  "astra": {
+   "play": "M7 HORSILY",
+   "score": 36,
+   "leave": "I"
+  },
+  "hasty": {
+   "play": "M7 HORSILY",
+   "score": 36,
+   "leave": "I"
+  },
+  "cgp": "15/15/15/15/15/9U5/2P6N5/2H3JORS5/2O6N5/2B2DUNNARTS2/2I6G5/2SLIMMERs5/2T12/15/15 HIILORY/ 135/130 0"
+ },
+ {
+  "id": "p73-b-04",
+  "bag": 45,
+  "category": "same",
+  "astra": {
+   "play": "8L KOBO",
+   "score": 45,
+   "leave": "CIIO"
+  },
+  "hasty": {
+   "play": "8L KOBO",
+   "score": 45,
+   "leave": "CIIO"
+  },
+  "cgp": "15/15/15/3A11/3G11/3L5U5/2PE5N2H2/2HE2JORS2O2/2O6N2R2/2B2DUNNARTS2/2I6G2I2/2SLIMMERs2L2/2T9Y2/15/15 BCIIKOO/ 171/154 0"
+ },
+ {
+  "id": "p73-b-05",
+  "bag": 40,
+  "category": "more points",
+  "astra": {
+   "play": "8A COHEN",
+   "score": 30,
+   "leave": "GIIT"
+  },
+  "hasty": {
+   "play": "8A OCHE",
+   "score": 27,
+   "leave": "GIINT"
+  },
+  "cgp": "15/15/15/3A11/3G11/3L5U5/2PE5N2H2/2HE2JORS1KOBO/2O6N2R2/2B2DUNNARTS2/2I1QI3G2I2/2SLIMMERs2L2/2T9Y2/15/15 CGIINOT/ 216/204 0",
+  "addmoves": "8A COHEN, 8A OCHE",
+  "four": [
+   54.51,
+   60.74
+  ],
+  "six": [
+   54.76,
+   60.98
+  ]
+ },
+ {
+  "id": "p73-b-06",
+  "bag": 30,
+  "category": "same",
+  "astra": {
+   "play": "15G ATIGI",
+   "score": 32,
+   "leave": "OU"
+  },
+  "hasty": {
+   "play": "15G ATIGI",
+   "score": 32,
+   "leave": "OU"
+  },
+  "cgp": "15/15/15/3A11/3G11/3L5U5/2PE5N2H2/COHEN1JORS1KOBO/2O6N2R2/2B2DUNNARTS2/2I1QI3G2I2/2SLIMMERs2L2/2T9Y2/2SLuFFED6/15 AGIIOTU/ 246/290 0"
+ },
+ {
+  "id": "p73-b-07",
+  "bag": 19,
+  "category": "same",
+  "astra": {
+   "play": "1K WOOED",
+   "score": 30,
+   "leave": "CEU"
+  },
+  "hasty": {
+   "play": "1K WOOED",
+   "score": 30,
+   "leave": "CEU"
+  },
+  "cgp": "10W4/10A4/10I4/3A6V4/3G6E4/3L5UR4/2PE5N2H2/COHEN1JORS1KOBO/2O6N2R2/2B2DUNNARTS2/2I1QI3G2I2/2SLIMMERs2L2/2T9Y2/2SLuFFED6/6ATIGI4 CDEEOOU/ 278/316 0"
+ },
+ {
+  "id": "p73-b-08",
+  "bag": 13,
+  "category": "same",
+  "astra": {
+   "play": "5D GWEDUC",
+   "score": 26,
+   "leave": "EP"
+  },
+  "hasty": {
+   "play": "5D GWEDUC",
+   "score": 26,
+   "leave": "EP"
+  },
+  "cgp": "10WOOED/9ZA4/9AI4/3A6V4/3G6E4/3L5UR4/2PE5N2H2/COHEN1JORS1KOBO/2O6N2R2/2B2DUNNARTS2/2I1QI3G2I2/2SLIMMERs2L2/2T9Y2/2SLuFFED6/6ATIGI4 CDEEPUW/ 308/380 0"
+ },
+ {
+  "id": "p73-b-09",
+  "bag": 6,
+  "category": "same",
+  "astra": {
+   "play": "2M PEE",
+   "score": 21,
+   "leave": "AEIT"
+  },
+  "hasty": {
+   "play": "2M PEE",
+   "score": 21,
+   "leave": "AEIT"
+  },
+  "cgp": "10WOOED/9ZA4/9AI4/3A6V4/3GWEDUC1E4/3LEX3UR4/2PE5N2H2/COHEN1JORS1KOBO/2O6N2R2/2B2DUNNARTS2/2I1QI3G2I2/2SLIMMERs2L2/2T9Y2/2SLuFFED6/6ATIGI4 AEEEIPT/ 334/436 0"
+ },
+ {
+  "id": "p74-a-01",
+  "bag": 86,
+  "category": "placement",
+  "astra": {
+   "play": "H4 VIRTU",
+   "score": 24,
+   "leave": "DE"
+  },
+  "hasty": {
+   "play": "8D VIRTU",
+   "score": 24,
+   "leave": "DE"
+  },
+  "cgp": "15/15/15/15/15/15/15/15/15/15/15/15/15/15/15 DEIRTUV/ 0/0 0",
+  "addmoves": "H4 VIRTU, 8D VIRTU",
+  "four": [
+   54.6,
+   54.71
+  ]
+ },
+ {
+  "id": "p74-a-02",
+  "bag": 77,
+  "category": "same",
+  "astra": {
+   "play": "J2 DECAGrAM",
+   "score": 71,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "J2 DECAGrAM",
+   "score": 71,
+   "leave": ""
+  },
+  "cgp": "15/15/15/7V7/6DIVAN4/7R7/7T7/7U7/15/15/15/15/15/15/15 ?ACDEGM/ 24/18 0"
+ },
+ {
+  "id": "p74-a-03",
+  "bag": 68,
+  "category": "same",
+  "astra": {
+   "play": "8J ANKLED",
+   "score": 48,
+   "leave": "FT"
+  },
+  "hasty": {
+   "play": "8J ANKLED",
+   "score": 48,
+   "leave": "FT"
+  },
+  "cgp": "15/9D5/9E5/7V1C5/6DIVAN4/5JOR1G5/7T1r5/7U1A5/9M5/15/15/15/15/15/15 DEFKLNT/ 95/47 0"
+ },
+ {
+  "id": "p74-a-04",
+  "bag": 58,
+  "category": "same",
+  "astra": {
+   "play": "O1 TEPEFY",
+   "score": 42,
+   "leave": "IS"
+  },
+  "hasty": {
+   "play": "O1 TEPEFY",
+   "score": 42,
+   "leave": "IS"
+  },
+  "cgp": "15/9D5/9E5/7V1COURIE/6DIVAN4/5JOR1G5/7T1r5/7U1ANKLED/9M5/15/15/15/15/15/15 EFIPSTY/ 143/67 0"
+ },
+ {
+  "id": "p74-a-05",
+  "bag": 46,
+  "category": "equal score",
+  "astra": {
+   "play": "7F OWT",
+   "score": 30,
+   "leave": "IQSSX"
+  },
+  "hasty": {
+   "play": "11C QIS",
+   "score": 30,
+   "leave": "OSWX"
+  },
+  "cgp": "14T/9D4E/9E4P/7V1COURIE/6DIVAN3F/5JOR1G4Y/7T1r5/7U1ANKLED/9M5/3AUNTIES5/15/15/15/15/15 IOQSSWX/ 185/144 0",
+  "addmoves": "7F OWT, 11C QIS",
+  "four": [
+   72.86,
+   76.7
+  ],
+  "six": [
+   72.08,
+   76.66
+  ]
+ },
+ {
+  "id": "p74-a-06",
+  "bag": 41,
+  "category": "fewer points",
+  "astra": {
+   "play": "E9 QUIP",
+   "score": 30,
+   "leave": "DSSX"
+  },
+  "hasty": {
+   "play": "E9 QUIPS",
+   "score": 32,
+   "leave": "DSX"
+  },
+  "cgp": "14T/9D4E/9E1YOOP/7V1COURIE/6DIVAN3F/5JOR1G4Y/5OWT1r5/7U1ANKLED/9M5/3AUNTIES5/15/15/15/15/15 DIPQSSX/ 215/173 0",
+  "addmoves": "E9 QUIP, E9 QUIPS",
+  "four": [
+   72.42,
+   74.58
+  ],
+  "six": [
+   72.49,
+   74.95
+  ]
+ },
+ {
+  "id": "p74-a-07",
+  "bag": 36,
+  "category": "fewer points",
+  "astra": {
+   "play": "6L DIXY",
+   "score": 31,
+   "leave": "ERSS"
+  },
+  "hasty": {
+   "play": "13C XIS",
+   "score": 37,
+   "leave": "DERS"
+  },
+  "cgp": "14T/9D4E/9E1YOOP/7V1COURIE/6DIVAN3F/5JOR1G4Y/5OWT1r5/4EL1U1ANKLED/4Q4M5/3AUNTIES5/4I10/4P10/15/15/15 DEIRSSX/ 245/201 0",
+  "addmoves": "6L DIXY, 13C XIS",
+  "four": [
+   85.9,
+   87.54
+  ],
+  "six": [
+   84.44,
+   86.86
+  ]
+ },
+ {
+  "id": "p74-a-08",
+  "bag": 26,
+  "category": "same",
+  "astra": {
+   "play": "13C SIERRAS",
+   "score": 85,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "13C SIERRAS",
+   "score": 85,
+   "leave": ""
+  },
+  "cgp": "14T/3I5D4E/3N5E1YOOP/3F3V1COURIE/3L2DIVAN3F/3A1JOR1G1DIXY/3T1OWT1r5/3EEL1U1ANKLED/4Q4M5/3AUNTIES5/4I10/4P10/15/15/15 AEIRRSS/ 276/277 0"
+ },
+ {
+  "id": "p74-a-09",
+  "bag": 16,
+  "category": "same",
+  "astra": {
+   "play": "15H HIRAeTHS",
+   "score": 89,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "15H HIRAeTHS",
+   "score": 89,
+   "leave": ""
+  },
+  "cgp": "14T/3I5D4E/3N5E1YOOP/3F3V1COURIE/3L2DIVAN3F/3A1JOR1G1DIXY/3T1OWT1r5/3EEL1U1ANKLED/4Q4M5/3AUNTIES5/4I10/4P2W7/2SIERRAS6/7A7/7H7 ?AHIRST/ 361/319 0"
+ },
+ {
+  "id": "p74-a-10",
+  "bag": 8,
+  "category": "same",
+  "astra": {
+   "play": "13L ZOBU",
+   "score": 38,
+   "leave": "NOT"
+  },
+  "hasty": {
+   "play": "13L ZOBU",
+   "score": 38,
+   "leave": "NOT"
+  },
+  "cgp": "14T/3I5D4E/3N5E1YOOP/3F3V1COURIE/3L2DIVAN3F/3A1JOR1G1DIXY/3T1OWT1r5/3EEL1U1ANKLED/4Q4M5/3AUNTIES5/4I10/4P2W7/2SIERRAS6/7A5A1/7HIRAeTHS BNOOTUZ/ 450/329 0"
+ },
+ {
+  "id": "p74-b-01",
+  "bag": 81,
+  "category": "more points",
+  "astra": {
+   "play": "F6 JAR",
+   "score": 26,
+   "leave": "DNRUV"
+  },
+  "hasty": {
+   "play": "E7 DIVAN",
+   "score": 18,
+   "leave": "JRU"
+  },
+  "cgp": "15/15/15/15/15/15/15/3VIRTU7/15/15/15/15/15/15/15 ADJNRUV/ 0/24 0",
+  "addmoves": "F6 JAR, E7 DIVAN",
+  "four": [
+   35.05,
+   36.24
+  ]
+ },
+ {
+  "id": "p74-b-02",
+  "bag": 76,
+  "category": "same",
+  "astra": {
+   "play": "H1 DROVE",
+   "score": 46,
+   "leave": "NU"
+  },
+  "hasty": {
+   "play": "H1 DROVE",
+   "score": 46,
+   "leave": "NU"
+  },
+  "cgp": "15/15/15/15/4GAM8/5J9/5A9/3VIRTU7/15/15/15/15/15/15/15 DENORUV/ 26/47 0"
+ },
+ {
+  "id": "p74-b-03",
+  "bag": 66,
+  "category": "more points",
+  "astra": {
+   "play": "D11 TAUON",
+   "score": 20,
+   "leave": "IU"
+  },
+  "hasty": {
+   "play": "2H RAINOUT",
+   "score": 18,
+   "leave": "U"
+  },
+  "cgp": "7D7/7R7/7O7/7V7/4GAME7/5J9/4FA9/3VIRTU7/4N10/4K10/4E10/4D10/15/15/15 AINOTUU/ 72/80 0",
+  "addmoves": "D11 TAUON, 2H RAINOUT",
+  "four": [
+   38.62,
+   40.77
+  ],
+  "six": [
+   40.57,
+   40.79
+  ]
+ },
+ {
+  "id": "p74-b-04",
+  "bag": 54,
+  "category": "more points",
+  "astra": {
+   "play": "3M UNI",
+   "score": 16,
+   "leave": "AEIS"
+  },
+  "hasty": {
+   "play": "10E KUIA",
+   "score": 10,
+   "leave": "EINS"
+  },
+  "cgp": "7D7/5DiRECTLY2/7O7/7V7/4GAME7/5J9/4FA9/3VIRTU7/4N10/4K10/3TE10/3AD10/3U11/3O11/3N11 AEIINSU/ 92/153 0",
+  "addmoves": "3M UNI, 10E KUIA",
+  "four": [
+   22.47,
+   24.19
+  ]
+ },
+ {
+  "id": "p74-b-05",
+  "bag": 44,
+  "category": "more points",
+  "astra": {
+   "play": "G5 MONTE",
+   "score": 25,
+   "leave": "AEIS"
+  },
+  "hasty": {
+   "play": "G5 MOAT",
+   "score": 23,
+   "leave": "EEINS"
+  },
+  "cgp": "7D7/5DiRECTLY2/7O4UNI/7V7/4GAME7/5J9/4FA9/3VIRTU7/4N10/4K10/3TE10/3AD10/3U11/3O11/SWINEPOX7 AEEINOS/ 108/383 0",
+  "addmoves": "G5 MONTE, G5 MOAT",
+  "four": [
+   0.05,
+   0.05
+  ]
+ },
+ {
+  "id": "p74-b-06",
+  "bag": 40,
+  "category": "same",
+  "astra": {
+   "play": "F10 YA",
+   "score": 33,
+   "leave": "EIIOS"
+  },
+  "hasty": {
+   "play": "F10 YA",
+   "score": 33,
+   "leave": "EIIOS"
+  },
+  "cgp": "7D7/5DiRECTLY1Q/7O4UNI/7V7/4GAME7/5JO8/4FAN8/3VIRTU7/4N1E8/4K10/3TE10/3AD10/3U11/3O11/SWINEPOX7 AEIIOSY/ 133/394 0"
+ },
+ {
+  "id": "p74-b-07",
+  "bag": 37,
+  "category": "equal score",
+  "astra": {
+   "play": "4H VOILE",
+   "score": 16,
+   "leave": "EIS"
+  },
+  "hasty": {
+   "play": "14A IO",
+   "score": 16,
+   "leave": "EEILS"
+  },
+  "cgp": "7D7/5DiRECTLY1Q/7O4UNI/7V7/4GAME7/5JOR7/4FAN8/3VIRTU7/4N1E8/4KY9/3TEA9/3AD10/3U11/3O11/SWINEPOX7 EEIILOS/ 166/414 0",
+  "addmoves": "4H VOILE, 14A IO",
+  "four": [
+   0.04,
+   0.03
+  ]
+ },
+ {
+  "id": "p74-b-08",
+  "bag": 26,
+  "category": "same",
+  "astra": {
+   "play": "A8 FELSITES",
+   "score": 86,
+   "leave": ""
+  },
+  "hasty": {
+   "play": "A8 FELSITES",
+   "score": 86,
+   "leave": ""
+  },
+  "cgp": "7D7/5DiRECTLY1Q/7O4UNI/7VOILE3/4GAME7/5JOR7/4FAN8/3VIRTU7/4N1EPEIRIDS1/4KY9/3TEA9/3AD10/3U11/3O11/SWINEPOX7 EEFILST/ 182/482 0"
+ },
+ {
+  "id": "p74-b-09",
+  "bag": 12,
+  "category": "same",
+  "astra": {
+   "play": "8L HAAR",
+   "score": 47,
+   "leave": "GNW"
+  },
+  "hasty": {
+   "play": "8L HAAR",
+   "score": 47,
+   "leave": "GNW"
+  },
+  "cgp": "7D7/5DiRECTLY1Q/7O4UNI/7VOILE3/4GAME7/5JOR7/4FAN8/F2VIRTU7/E3N1EPEIRIDS1/L3KY9/S2TEA9/I2AD10/T2U11/E2O3ASHTRAy1/SWINEPOX7 AAGHNRW/ 268/575 0"
+ },
+ {
+  "id": "p74-b-10",
+  "bag": 6,
+  "category": "same",
+  "astra": {
+   "play": "L12 WARB",
+   "score": 36,
+   "leave": "EGIN"
+  },
+  "hasty": {
+   "play": "L12 WARB",
+   "score": 36,
+   "leave": "EGIN"
+  },
+  "cgp": "7D7/5DiRECTLY1Q/7O4UNI/7VOILE3/4GAME7/5JOR7/4FAN8/F2VIRTU3HAAR/E3N1EPEIRIDS1/L3KY9/S2TEA9/I2AD10/T2U8ZO1/E2O3ASHTRAy1/SWINEPOX7 ABEGINW/ 315/620 0"
+ }
+]

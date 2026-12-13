@@ -1,0 +1,589 @@
+{
+ "K01": {
+  "source": "last-9",
+  "cgp": "7ALAMODES/9BEE2p/14e/12S1C/12H1T/9V2I1R/4REZ2I2N1I/CINQ1UEY1TANNIN/3U1GAUGE2I2/3OOH1SIX2E2/3T4B3D2/2FA3PERVY3/2U4L3OGEE/2J4O3DOWT/TRIMER1D4OKA AAFINRW/ 428/376 0",
+  "moves": [
+   {
+    "play": "4G FARINAS",
+    "score": 22,
+    "leave": "W",
+    "new": {
+     "51": "F",
+     "52": "A",
+     "53": "R",
+     "54": "I",
+     "55": "N",
+     "56": "A"
+    },
+    "wtl": [
+     5,
+     0,
+     3
+    ],
+    "scan_win": 61.17
+   },
+   {
+    "play": "14B AJAR",
+    "score": 32,
+    "leave": "FINW",
+    "new": {
+     "196": "A",
+     "198": "A",
+     "199": "R"
+    },
+    "wtl": [
+     3,
+     0,
+     5
+    ],
+    "scan_win": 37.0
+   }
+  ],
+  "scan": [
+   "N10 FA",
+   "2F FAW",
+   "14C JAFA",
+   "4G FARINAS",
+   "3I FAW",
+   "14B AJAR",
+   "14C JAW"
+  ],
+  "board": ".......ALAMODES.........BEE..p..............e............S.C............H.T.........V..I.R....REZ..I..N.ICINQ.UEY.TANNIN...U.GAUGE..I.....OOH.SIX..E.....T....B...D....FA...PERVY.....U....L...OGEE..J....O...DOWTTRIMER.D....OKA",
+  "bag": 1,
+  "rack": "AAFINRW",
+  "unseen": "AELLOPST",
+  "scores": [
+   428,
+   376
+  ]
+ },
+ "K02": {
+  "source": "last-16",
+  "cgp": "12W2/1A7PAGER1/1BI5CAW1EH1/1OF3CLEPES1Y1/1R6LEDUM2/1T9SOZ1/1E5AUTOED2/BE5AGOOD3/A8L5/R6F1T5/O2ENROOTs5/QUIT3R3HIND/U4MINIfIES2/E6I7/SANG3X7 AEIKNNT/ 378/402 0",
+  "moves": [
+   {
+    "play": "D1 KANT",
+    "score": 43,
+    "leave": "EIN",
+    "new": {
+     "3": "K",
+     "18": "A",
+     "33": "N",
+     "48": "T"
+    },
+    "wtl": [
+     8,
+     0,
+     0
+    ],
+    "scan_win": 100.0
+   },
+   {
+    "play": "D1 KENTIA",
+    "score": 47,
+    "leave": "N",
+    "new": {
+     "3": "K",
+     "18": "E",
+     "33": "N",
+     "48": "T",
+     "63": "I",
+     "78": "A"
+    },
+    "wtl": [
+     4,
+     0,
+     4
+    ],
+    "scan_win": 63.17
+   }
+  ],
+  "scan": [
+   "D1 KANT",
+   "D1 KANTEN",
+   "D1 KENT",
+   "D1 KENTIA",
+   "D2 INTAKE"
+  ],
+  "board": "............W...A.......PAGER..BI.....CAW.EH..OF...CLEPES.Y..R......LEDUM...T.........SOZ..E.....AUTOED..BE.....AGOOD...A........L.....R......F.T.....O..ENROOTs.....QUIT...R...HINDU....MINIfIES..E......I.......SANG...X.......",
+  "bag": 1,
+  "rack": "AEIKNNT",
+  "unseen": "AIJLRVVY",
+  "scores": [
+   378,
+   402
+  ]
+ },
+ "K03": {
+  "source": "p71-a-04",
+  "cgp": "15/15/15/15/15/15/1l4ZOBO5/YA1FIVES7/AVIAN10/LA13/EN13/1D13/CINQ11/1N13/15 DEIIOSS/ 121/122 0",
+  "moves": [
+   {
+    "play": "K3 IODISES",
+    "score": 82,
+    "leave": "",
+    "new": {
+     "40": "I",
+     "55": "O",
+     "70": "D",
+     "85": "I",
+     "100": "S",
+     "115": "E",
+     "130": "S"
+    }
+   },
+   {
+    "play": "K1 IODISES",
+    "score": 82,
+    "leave": "",
+    "new": {
+     "10": "I",
+     "25": "O",
+     "40": "D",
+     "55": "I",
+     "70": "S",
+     "85": "E",
+     "100": "S"
+    }
+   }
+  ],
+  "board": "...........................................................................................l....ZOBO.....YA.FIVES.......AVIAN..........LA.............EN..............D.............CINQ............N............................",
+  "bag": 59,
+  "rack": "DEIIOSS",
+  "unseen": "?AAAAABCDDEEEEEEEEEFGGGHHIIIIJKLLLMMNNOOOOOPPRRRRRRSTTTTTTUUUUWWXY",
+  "scores": [
+   121,
+   122
+  ]
+ },
+ "K04": {
+  "source": "last-14",
+  "cgp": "15/15/3B11/2NU11/1VIDIOT8/2QI10O/2A3J7U/FIBS1GIO6T/3C2MUX5L/AW1R2P1ICE2FE/1EVENLY6LA/2OW4DONSHiP/1AG2NARY2HETS/1GI1RELEARN4/ZOEAE3DEUTzIA EIMOORT/ 391/378 0",
+  "moves": [
+   {
+    "play": "N5 OM",
+    "score": 20,
+    "leave": "EIORT",
+    "new": {
+     "73": "O",
+     "88": "M"
+    },
+    "wtl": [
+     1,
+     0,
+     7
+    ],
+    "scan_win": 26.11
+   },
+   {
+    "play": "N6 MOI",
+    "score": 25,
+    "leave": "EORT",
+    "new": {
+     "88": "M",
+     "103": "O",
+     "118": "I"
+    },
+    "wtl": [
+     1,
+     0,
+     7
+    ],
+    "scan_win": 12.22
+   }
+  ],
+  "scan": [
+   "N2 METRO",
+   "N5 OM",
+   "N6 MOE",
+   "N4 TOMO",
+   "N6 MOI",
+   "N4 OOM",
+   "N6 MO"
+  ],
+  "board": ".................................B.............NU............VIDIOT..........QI..........O..A...J.......UFIBS.GIO......T...C..MUX.....LAW.R..P.ICE..FE.EVENLY......LA..OW....DONSHiP.AG..NARY..HETS.GI.RELEARN....ZOEAE...DEUTzIA",
+  "bag": 1,
+  "rack": "EIMOORT",
+  "unseen": "ADEKNRST",
+  "scores": [
+   391,
+   378
+  ]
+ },
+ "K05": {
+  "source": "p58-a-05",
+  "cgp": "15/15/15/15/10R4/9BEET2/4PA2BOFFO2/3GARUDA1A4/4GI1E2L4/4OK1c2LO3/4DI1E2EX3/7A2NO3/7S7/7E7/7S7 ACIINYZ/ 160/130 0",
+  "moves": [
+   {
+    "play": "14B CYANIZE",
+    "score": 46,
+    "leave": "I",
+    "new": {
+     "196": "C",
+     "197": "Y",
+     "198": "A",
+     "199": "N",
+     "200": "I",
+     "201": "Z"
+    }
+   },
+   {
+    "play": "8M CAZ",
+    "score": 47,
+    "leave": "IINY",
+    "new": {
+     "117": "C",
+     "118": "A",
+     "119": "Z"
+    }
+   }
+  ],
+  "board": "......................................................................R.............BEET......PA..BOFFO.....GARUDA.A........GI.E..L........OK.c..LO.......DI.E..EX..........A..NO..........S..............E..............S.......",
+  "bag": 47,
+  "rack": "ACIINYZ",
+  "unseen": "?AAACDDEEEEEEGHHIIIIIJLLMMNNNNOOOPQRRRRSSTTTTTUUUVVWWY",
+  "scores": [
+   160,
+   130
+  ]
+ },
+ "K06": {
+  "source": "last-4",
+  "cgp": "V1D11S/UNI5G5I/MUG5R2QUAT/1N6I1OW2Z/1C6L1OE3/1L6L2R3/BECLOAK1A2T3/O5ODDITY3/OVERNEW1E6/H3OX9/A14/I2PUN9/SABERED8/5FIlIATE3/3JaSMIN1OTARY AEEEHPT/ 431/415 0",
+  "moves": [
+   {
+    "play": "N10 HEAPER",
+    "score": 38,
+    "leave": "ET",
+    "new": {
+     "148": "H",
+     "163": "E",
+     "178": "A",
+     "193": "P",
+     "208": "E"
+    },
+    "wtl": [
+     2,
+     0,
+     6
+    ],
+    "scan_win": 24.94
+   },
+   {
+    "play": "H1 HAET",
+    "score": 32,
+    "leave": "EEP",
+    "new": {
+     "7": "H",
+     "22": "A",
+     "37": "E",
+     "52": "T"
+    },
+    "wtl": [
+     6,
+     0,
+     2
+    ],
+    "scan_win": 73.11
+   }
+  ],
+  "scan": [
+   "N10 HEATER",
+   "H1 HAET",
+   "N10 HEAPER",
+   "5B CHEEP",
+   "N10 PETHER"
+  ],
+  "board": "V.D...........SUNI.....G.....IMUG.....R..QUAT.N......I.OW..Z.C......L.OE....L......L..R...BECLOAK.A..T...O.....ODDITY...OVERNEW.E......H...OX.........A..............I..PUN.........SABERED.............FIlIATE......JaSMIN.OTARY",
+  "bag": 1,
+  "rack": "AEEEHPT",
+  "unseen": "AEFGINRS",
+  "scores": [
+   431,
+   415
+  ]
+ },
+ "K07": {
+  "source": "last-10",
+  "cgp": "3P1AQUA6/3REW9/3ALE9/3TI10/2LEX10/1LORIC9/T1Z1r2TOBY4/WHEYS2ODIUM3/I1NE4DOPA3/N2A3G3GAVE/K2RANDIEST3N/I2S2OU3J2F/N5OS3O2I/g6TETCHIER/7O3N2E ADEFGRV/ 384/380 0",
+  "moves": [
+   {
+    "play": "2I GRAVED",
+    "score": 29,
+    "leave": "F",
+    "new": {
+     "23": "G",
+     "24": "R",
+     "25": "A",
+     "26": "V",
+     "27": "E",
+     "28": "D"
+    },
+    "wtl": [
+     6,
+     0,
+     2
+    ],
+    "scan_win": 100.0
+   },
+   {
+    "play": "2I DEFRAG",
+    "score": 29,
+    "leave": "V",
+    "new": {
+     "23": "D",
+     "24": "E",
+     "25": "F",
+     "26": "R",
+     "27": "A",
+     "28": "G"
+    },
+    "wtl": [
+     7,
+     0,
+     1
+    ],
+    "scan_win": 86.83
+   }
+  ],
+  "scan": [
+   "2I DEFRAG",
+   "2I GRAVED",
+   "G3 FAV",
+   "G3 FAG",
+   "3B AVALED"
+  ],
+  "board": "...P.AQUA.........REW............ALE............TI............LEX...........LORIC.........T.Z.r..TOBY....WHEYS..ODIUM...I.NE....DOPA...N..A...G...GAVEK..RANDIEST...NI..S..OU...J..FN.....OS...O..Ig......TETCHIER.......O...N..E",
+  "bag": 1,
+  "rack": "ADEFGRV",
+  "unseen": "ABEILMRU",
+  "scores": [
+   384,
+   380
+  ]
+ },
+ "K08": {
+  "source": "twins",
+  "cgp": "7BUGGY3/1AFLAJ1E7/5O1W7/4ME1I1V5/3mE2GLENT3/2QIN4XU4/2ISH1ImPETUS2/3KINDA1D1POLT/3ER3T1COBIA/3Y4U6/3EF3R6/3DAMOZEL5/4V1WHEATEN2/3CEROONS5/7S7 AEIIORR/ 427/368 0",
+  "moves": [
+   {
+    "play": "12L AERO",
+    "score": 16,
+    "leave": "IIR",
+    "new": {
+     "176": "A",
+     "177": "E",
+     "178": "R",
+     "179": "O"
+    },
+    "wtl": [
+     6,
+     0,
+     2
+    ]
+   },
+   {
+    "play": "3B REI",
+    "score": 20,
+    "leave": "AIOR",
+    "new": {
+     "31": "R",
+     "32": "E",
+     "33": "I"
+    },
+    "wtl": [
+     8,
+     0,
+     0
+    ]
+   }
+  ],
+  "board": ".......BUGGY....AFLAJ.E............O.W...........ME.I.V........mE..GLENT.....QIN....XU......ISH.ImPETUS.....KINDA.D.POLT...ER...T.COBIA...Y....U.........EF...R.........DAMOZEL.........V.WHEATEN.....CEROONS............S.......",
+  "bag": 1,
+  "rack": "AEIIORR",
+  "unseen": "AADINORT",
+  "scores": [
+   427,
+   368
+  ]
+ },
+ "K09": {
+  "source": "p60-a-03",
+  "cgp": "15/15/15/15/15/15/15/STOWAGES7/7W7/3VOLTED6/6OR7/6IF7/6T8/6O8/6I8 EHIIOSV/ 128/26 0",
+  "moves": [
+   {
+    "play": "15D VISIE",
+    "score": 36,
+    "leave": "HIO",
+    "new": {
+     "213": "V",
+     "214": "I",
+     "215": "S",
+     "217": "E"
+    }
+   },
+   {
+    "play": "D10 VIVO",
+    "score": 20,
+    "leave": "EHIS",
+    "new": {
+     "153": "I",
+     "168": "V",
+     "183": "O"
+    }
+   }
+  ],
+  "board": ".........................................................................................................STOWAGES..............W..........VOLTED............OR.............IF.............T..............O..............I........",
+  "bag": 64,
+  "rack": "EHIIOSV",
+  "unseen": "??AAAAAAAABBCCDDDEEEEEEEEEFGGHIIIIIJKLLLMMNNNNNNOOOPPQRRRRRSTTTUUUUXYYZ",
+  "scores": [
+   128,
+   26
+  ]
+ },
+ "K10": {
+  "source": "last-6",
+  "cgp": "OCCY10B/2L10JA/2O4TORTURED/2TROOLIE4D1/2H1FRAP5IT/1XI11I/1Un2VINA3YUK/2G3FAG1OHO1I/6sMEARED2/3NAB3MET3/4WANDLES4/VEGIE2O7/1WINS2Z7/7E7/7N7 AEENRSU/ 428/397 0",
+  "moves": [
+   {
+    "play": "I13 AE",
+    "score": 17,
+    "leave": "ENRSU",
+    "new": {
+     "188": "A",
+     "203": "E"
+    },
+    "wtl": [
+     8,
+     0,
+     0
+    ],
+    "scan_win": 100.0
+   },
+   {
+    "play": "14A REEN",
+    "score": 27,
+    "leave": "ASU",
+    "new": {
+     "195": "R",
+     "196": "E",
+     "197": "E",
+     "198": "N"
+    },
+    "wtl": [
+     7,
+     0,
+     1
+    ],
+    "scan_win": 87.78
+   }
+  ],
+  "scan": [
+   "I13 ANE",
+   "14A SEEN",
+   "I11 LEA",
+   "I13 AE",
+   "14A REEN",
+   "I11 LEAN",
+   "I13 EAU"
+  ],
+  "board": "OCCY..........B..L..........JA..O....TORTURED..TROOLIE....D...H.FRAP.....IT.XI...........I.Un..VINA...YUK..G...FAG.OHO.I......sMEARED.....NAB...MET.......WANDLES....VEGIE..O........WINS..Z..............E..............N.......",
+  "bag": 1,
+  "rack": "AEENRSU",
+  "unseen": "AEILPQST",
+  "scores": [
+   428,
+   397
+  ]
+ },
+ "K11": {
+  "source": "last-7",
+  "cgp": "ZEBEC1AG7/2L1R1UN7/2I1A1DO6R/KININ1IS5FA/N1Y1E1TE2P1PAM/A3F1IS2L1AWE/W3L1O3I1V1O/E1THYINE2C3U/2O4RETABLOS/2R7T4/2Q7E4/JEuX6DUI2/AVI12/GOe12/G1R12 ADENOTU/ 407/432 0",
+  "moves": [
+   {
+    "play": "11C QAT",
+    "score": 33,
+    "leave": "DENOU",
+    "new": {
+     "153": "A",
+     "154": "T"
+    },
+    "wtl": [
+     0,
+     1,
+     7
+    ],
+    "scan_win": 18.03
+   },
+   {
+    "play": "15C ROTUNDA",
+    "score": 27,
+    "leave": "E",
+    "new": {
+     "213": "O",
+     "214": "T",
+     "215": "U",
+     "216": "N",
+     "217": "D",
+     "218": "A"
+    },
+    "wtl": [
+     1,
+     0,
+     7
+    ],
+    "scan_win": 13.89
+   }
+  ],
+  "scan": [
+   "15C RONDEAU",
+   "11C QAT",
+   "15C REDOUT",
+   "15C ROTUNDA",
+   "15C READOUT"
+  ],
+  "board": "ZEBEC.AG.........L.R.UN.........I.A.DO......RKININ.IS.....FAN.Y.E.TE..P.PAMA...F.IS..L.AWEW...L.O...I.V.OE.THYINE..C...U..O....RETABLOS..R.......T......Q.......E....JEuX......DUI..AVI............GOe............G.R............",
+  "bag": 1,
+  "rack": "ADENOTU",
+  "unseen": "DEHMORST",
+  "scores": [
+   407,
+   432
+  ]
+ },
+ "K12": {
+  "source": "p60-b-09",
+  "cgp": "tUBFASTS7/7TAK5/7OXO5/7WE6/6QADIS4/5JIG7/2CECA1E1V5/2A4SWERF2N/2YA5L4G/2EL5D1G1HA/2NA5TOITOI/2NE7M1OO/2E8P1V1/BIDI9E1/10IMINO ?DHILTZ/ 260/374 0",
+  "moves": [
+   {
+    "play": "B10 Za",
+    "score": 64,
+    "leave": "DHILT",
+    "new": {
+     "136": "Z",
+     "151": "a"
+    }
+   },
+   {
+    "play": "C1 BLITZ",
+    "score": 32,
+    "leave": "?DH",
+    "new": {
+     "17": "L",
+     "32": "I",
+     "47": "T",
+     "62": "Z"
+    }
+   }
+  ],
+  "board": "tUBFASTS..............TAK............OXO............WE............QADIS.........JIG.........CECA.E.V.......A....SWERF..N..YA.....L....G..EL.....D.G.HA..NA.....TOITOI..NE.......M.OO..E........P.V.BIDI.........E...........IMINO",
+  "bag": 13,
+  "rack": "?DHILTZ",
+  "unseen": "AEEEELNNOPRRRRRTUUUY",
+  "scores": [
+   260,
+   374
+  ]
+ }
+}
